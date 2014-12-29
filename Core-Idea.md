@@ -18,6 +18,10 @@ You are an overthrown crown-prince, hiding in deep forest. You have to take back
 
 * **Disloyal followers:** Beware, as some followers are not loyal and can turn against you, which result in either resource loss, ambush at your weak point or even convert current followers to turn against you.
 
+### Economy:
+
+The base settlement has maximum number of 30 settlers (including you). Each settler has exactly the same number of stats as you do, however, the allocation of points varies depending on their occupation. Each type of resource/product requires a specialised occupation.
+
 ### Battles:
 
 All battles will happen in realtime. Battle mechanic is simple: better troop = better chance of winning, with a bit of strategy in that some troop are better to use against a certain type of troop (for example calvary vs archers or lance vs calvary), or have better chance of winning on certain type of terrain (for example archer on elevated ground, or calvary or empty field). 
