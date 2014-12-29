@@ -8,7 +8,12 @@ A turn-based game with realtime battle. 2D side scrolling.
 
 The player is an overthrown crown-prince, hiding in deep forest. Player try to take back his kingdom by expanding his settlement within the forest with activities such as recruiting followers, gathering resources, trading and attacking caravans, while defending the settlement from the King's troops.
 
-### How to recruit people:
+### Recruiting people:
 
-* Persuade passerby: Requires persuasion skill. Higher persuasion skill allows recruiting better followers (Better follower will have better skill, more additional sub-followers, or have more connections within the walls)
-* 
+* Persuasion skill: Requires persuasion point. Higher persuasion point allows recruiting better followers (Better follower will have better skill, more additional sub-followers, or have more connections)
+
+* Rescue prisoners: Kingdom prisoners can be persuaded to join your cause after being rescued from a successful raid on the King's caravans.  
+
+* Disloyal followers: Beware, as some followers are not loyal and can turn against you, which result in either resource loss, ambush at your weak point or even convert current followers to turn against you.
+
+* Liberate village: With high enough connection points, you will occasionally receive intel on nearby oppressed villages, and decide to bring your troops to liberate the people there. Liberating villages not only bring more followers but will provide constant source of income/supplies. Sending troops to attack village means thinning your defence at the base settlement, which may not be a wise choice earlier in the game.
