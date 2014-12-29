@@ -44,5 +44,6 @@ There is no concept of hit point. Every attack has a chance of hit/miss/blocked.
 
 You (and all any of your followers) have these following stats:
 
-Attack
-Defence
+* **Strength**: Each activity requires certain strength point. Also affects hit chance (calculated agains opponent's block rate)
+* **Dexterity**: Influence efficiency (speed & quality) of any activities.
+* **Influence**: Determines how likely your followers will stay loyal. Also affects how many followers you can have. Higher influence point allows recruiting better followers. 
