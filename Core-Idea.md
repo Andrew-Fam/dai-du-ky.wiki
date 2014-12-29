@@ -27,3 +27,7 @@ All battles will happen in realtime. Battle mechanic is simple: better troop = b
 * **Caravan Raid/Village Liberation:** You can sometimes receive intel about caravans passing by or oppressed villages that you can attack from scout (which are sent out by you) or connection (you can't control when you receive intel from connection). The more scout/connection points you have the better the information you get (number of troops, type of troops, potential loot, distance from base ect.) The quality of information decides the chance of the raid being successful, as it allows you to select the right troop, attack at the right direction or just simply not waste your troops against an opponent too strong.
 
 * **Settlement defence:** Every now and then, the King will send troops to attack your settlement, or disloyal followers may turn against you from within. Higher connection/scout point means higher chance of knowing before hand about external attacks, while higher leadership point / more loyal followers means higher chance of being tipped on revolt, or limit the chance of that happening at all.
+
+#### Battle control:
+
+You can control your troops at a very high level (reads simple) by setting overall strategy (attack, defend or support) on each fighter or a group of fighters. During a battle, you can switch between fighters for full control. Other fighters will be controlled by A.I.
