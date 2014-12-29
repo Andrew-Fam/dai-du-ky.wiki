@@ -2,7 +2,7 @@
 
 ## Core concept
 
-A turn-based game with realtime battle. 2D side scrolling.
+A turn-based game with realtime battle. 
 
 ### Main goal:
 
