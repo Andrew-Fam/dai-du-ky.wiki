@@ -6,7 +6,7 @@ A turn-based game with realtime battle. 2D side scrolling.
 
 ### Main goal:
 
-You are an overthrown crown-prince, hiding in deep forest. You have to take back your kingdom by expanding his settlement within the forest with activities such as recruiting followers, gathering resources, trading and attacking caravans, while defending the settlement from the King's troops.
+You are an overthrown crown-prince, hiding in deep forest. You have to take back your kingdom by expanding his settlement beyond the forest through activities such as recruiting followers, gathering resources, trading and attacking caravans, liberating villages, while defending your settlements from the King's troops.
 
 ### Recruiting people:
 
