@@ -10,7 +10,7 @@ You are an overthrown crown-prince, hiding in deep forest. You have to take back
 
 ### Recruiting people:
 
-* **Persuasion skill:** Recruiting followers requires persuasion point. Higher persuasion point allows recruiting better followers (Better follower will have better skill, more additional sub-followers, or bring more connections/resource)
+* **Influence skill:** Recruiting followers requires influence point. Higher influence point allows recruiting better followers (Better follower will have better skill, more additional sub-followers, or bring more connections/resource)
 
 * **Rescue prisoners:** Kingdom prisoners can be persuaded to join your cause after being rescued from a successful raid on the King's caravans.  
 
