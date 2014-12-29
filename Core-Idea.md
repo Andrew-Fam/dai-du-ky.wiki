@@ -34,4 +34,15 @@ All battles will happen in realtime. Battle mechanic is simple: better troop = b
 
 #### Battle control:
 
-You can control your troops at a very high level (reads simple) by setting overall strategy (attack, defend or support) on each fighter or a group of fighters. During a battle, you can switch between fighters for full control. Other fighters will be controlled by A.I.
+You can control your troops at a very high level (reads simple) by setting overall strategy (attack, defend or support) on each fighter or a group of fighters. During a battle, you can switch between fighters for full control. Other fighters will be controlled by A.I in accordance to the strategy that you set for the fighter or the group he belongs to.
+
+#### Fighting Mechanism:
+
+There is no concept of hit point. Every attack has a chance of hit/miss/blocked. On a hit, there is a chance of being wounded (unable to continue fighting but can recover after battle), or an instant kill. Better weapon will increase hit chance, while better armour will increase block chance.
+
+### Stats:
+
+You (and all any of your followers) have these following stats:
+
+Attack
+Defence
