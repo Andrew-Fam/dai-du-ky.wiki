@@ -18,6 +18,12 @@ You are an overthrown crown-prince, hiding in deep forest. You have to take back
 
 * **Disloyal followers:** Beware, as some followers are not loyal and can turn against you, which result in either resource loss, ambush at your weak point or even convert current followers to turn against you.
 
+### Battles:
 
+All battles will happen in realtime. Battle mechanic is simple: better troop = better chance of winning, with a bit of strategy in that some troop are better to use against a certain type of troop (for example calvary vs archers or lance vs calvary), or have better chance of winning on certain type of terrain (for example archer on elevated ground, or calvary or empty field). 
 
-* ****
+#### Types of battle:
+
+* Caravan Raid/Village Liberation: You can sometimes receive intel about caravans passing by or oppressed villages that you can attack from scout (which are sent out by you) or connection (you can't control when you receive intel from connection). The more scout/connection points you have the better the information you get (number of troops, type of troops, potential loot, distance from base ect.) The quality of information decides the chance of the raid being successful, as it allows you to select the right troop, attack at the right direction or just simply not waste your troops against a caravan too strong.
+
+* Settlement defence:
