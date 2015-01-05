@@ -23,7 +23,7 @@ Mỗi vũ khí có 4 chỉ số: "Độ bén", "Độ cứng", "Chất Lượng"
 
 * **Độ Cứng:** Nếu độ cứng lớn hơn hoặc bằng vũ khí đánh vào thì mới có tác dụng đỡ, còn không thì sẽ chịu full tác động cũa hit đó (bị thương hay chết luôn).
 
-* **Mức che phủ:** Mức che phủ quyết định chance đỡ của nhân vật. Ví dụ, 1 món đồ có mức che phủ là 40% thì tức là 40% đòn đánh của đối phương sẽ bị chặn bởi món đồ (còn chặn có được hay không thì tuỳ vào tương quan độ cứng của món đồ và vũ khí). Mức che phủ sẽ khác nhau tuỳ loại đồ: ví dụ 1 cái bao tay thì mức che phủ giao động từ 6% - 10%, 1 cái nón thì mức che phủ giao động từ 10% - 20% etc. etc. vậy nó mới thực tế. Mức che phủ này hoạt động 1 cách bị động, tức là sẽ được tính tới khi mà mày không bấm kịp để đỡ đòn khi mà đối phương sáng lên.
+* **Mức che phủ:** Mức che phủ quyết định chance đỡ của nhân vật. Ví dụ, 1 món đồ có mức che phủ là 40% thì tức là 40% đòn đánh của đối phương sẽ bị chặn bởi món đồ (còn chặn có được hay không thì tuỳ vào tương quan độ cứng của món đồ và vũ khí). Mức che phủ sẽ khác nhau tuỳ loại đồ: ví dụ 1 cái bao tay thì mức che phủ giao động từ 6% - 10%, 1 cái nón thì mức che phủ giao động từ 10% - 20% etc. etc. vậy nó mới thực tế. Mức che phủ này hoạt động 1 cách bị động, tức là sẽ được tính tới khi mà mày không bấm kịp để đỡ đòn khi mà đối phương sáng lên. Còn nếu mày bấm kịp lúc thì chắc chắn sẽ đỡ được đòn đó (bằng khiên hoặc vũ khí mày đang cầm nếu như mày không có khiên).
 
 * **Chất Lượng:** Tác dụng giống như đối với vũ khí. 
 
