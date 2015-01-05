@@ -4,3 +4,22 @@
 ## Cứu ba mẹ con.
 ## Phát ruộng
 ## Kẻ xấu xuất hiện
+
+
+# Ven Làng Phu Đông
+
+## Giúp dân giệt cướp lúa
+## Nghề rèn 101
+## Hỏi tội Cường hào
+
+
+# Làng Phu Đông
+
+## Hỏi tội cường hào
+## Tìm trầu
+## Kết giao với nhà giàu
+## Tìm trầu 2
+## Thổ phỉ báo thù
+## Kết nạp trợ thủ
+## Hộ tống đại gia
+## Giữa đường gãy kiếm
