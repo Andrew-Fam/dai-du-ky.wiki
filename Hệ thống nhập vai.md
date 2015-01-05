@@ -14,15 +14,15 @@ Mỗi chỉ số sẽ có 2 giá trị, một giá trị hiện thời và 1 gi�
 
 Chỉ số căn bản:
 
-* **Sức mạnh:** 
-* **Sức bền:**
-* **Sức hồi phục:**
-* **Mức tỉnh táo:**
+* **Sức mạnh:** Ảnh hưởng đến độ chính xác và tốc độ của mày.
+* **Sức bền:** Ảnh hưởng tới tốc độ giảm **Sức mạnh** của mày.
+* **Sức hồi phục:** Ảnh hưởng tới tốc độ hồi phục **Sức bền** của mày.
+* **Mức tỉnh táo:** Ảnh hưởng tới độ chính xác của mày. Mức nhỏ nhất là bất tỉnh.
 
 Chỉ số chiến đấu:
 
-* **Tốc độ:**
-* **Độ chính sác:**
+* **Tốc độ:** Bị ảnh hưởng bởi **Trọng lượng** của vũ khí/khiên và **Sức mạnh** của mày.
+* **Độ chính sác:** Bị ảnh hưởng bởi **Sức mạnh** và **Mức tỉnh táo**. Chỉ số này càng cao thì tỉ lệ ra đòn gây sát thương càng lớn.
 
 
 
