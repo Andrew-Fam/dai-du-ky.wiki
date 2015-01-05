@@ -27,5 +27,5 @@ Mỗi vũ khí có 3 chỉ số: "Độ bén"/"Độ cứng", "Chất Lượng",
 
 # Cách đánh:
 
-Không phải click chuột liên tục là đánh, mà khi đối phương ra đòn, hoặc có cơ hội cho mình ra đòn, sẽ có biểu tượng (hot-spot) hiện lên trên màn hình ở vị trí bất kỳ để mình tap vô để đỡ/ra đòn. Tuỳ theo chỉ số của trang bị và chỉ số của nhân vật/đối phương mà hot-spot sẽ to nhỏ và thời gian hiển thị nhanh chậm khác nhau, từ đó quyết định trận đánh là dễ hay khó. Cầm đồ cùi mà 
+Không phải click chuột liên tục là đánh, mà khi đối phương ra đòn, hoặc có cơ hội cho mình ra đòn, đối tượng ra đòn/đỡ đòn sẽ sáng lên, va mình phải click/tap vô đối tượng để đỡ/ra đòn. Chỉ khi sáng thì click vô mới có hiệu lực. Tuỳ theo chỉ số của trang bị và chỉ số của nhân vật/đối phương mà thời gian hiển thị nhanh chậm khác nhau, từ đó quyết định trận đánh là dễ hay khó. Cầm đồ cùi mà đánh đối thủ mạnh, hoặc cầm đồ mạnh nhưng quá sức cũng khó mà đánh thắng được.
 
