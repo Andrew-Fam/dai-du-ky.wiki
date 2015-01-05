@@ -16,7 +16,7 @@ Chỉ số căn bản:
 
 * **Sức mạnh:** Ảnh hưởng đến độ chính xác và tốc độ của mày.
 * **Sức bền:** Ảnh hưởng tới tốc độ giảm **Sức mạnh** của mày.
-* **Sức hồi phục:** Ảnh hưởng tới tốc độ hồi phục **Sức bền** của mày.
+* **Sức hồi phục:** Ảnh hưởng tới tốc độ hồi phục **Sức bền** & **Mức tỉnh táo** của mày.
 * **Mức tỉnh táo:** Ảnh hưởng tới độ chính xác của mày. Mức nhỏ nhất là bất tỉnh.
 
 Chỉ số chiến đấu:
