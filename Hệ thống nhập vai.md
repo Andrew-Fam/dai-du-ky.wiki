@@ -10,11 +10,21 @@ Không phải click chuột liên tục là đánh, mà khi đối phương ra �
 
 # Chỉ số nhân vật:
 
+Mỗi chỉ số sẽ có 2 giá trị, một giá trị hiện thời và 1 giá trị tối đa.
+
+Chỉ số căn bản:
+
 * **Sức mạnh:** 
 * **Sức bền:**
 * **Sức hồi phục:**
-* **Độ chính sác:**
 * **Mức tỉnh táo:**
+
+Chỉ số chiến đấu:
+
+* **Tốc độ:**
+* **Độ chính sác:**
+
+
 
 # Hệ thống vũ khí
 
@@ -39,4 +49,3 @@ Mỗi vũ khí có 4 chỉ số: "Độ bén", "Độ cứng", "Chất Lượng"
 
 
 **Chất lượng** quyết định vũ khí/giáp khiên có đáng giá hay không, tại vì chất lượng cao, xài được lâu thì mới đủ dùng trong trận đánh lớn, nhiều kẻ địch. Khi vũ khí hỏng hay giáp hỏng thì cầm chắc là chết (vì không đỡ được cũng không đánh được).
-
