@@ -12,13 +12,13 @@ Mỗi vũ khí có 3 chỉ số: "Độ bén"/"Độ cứng", "Chất Lượng",
 
 * **Độ Bén:** Áp dụng cho các vũ khí có lưỡi hoặc mũi (dao, kiếm, rìu, tên etc.) Có 4 mức độ từ nhỏ đến lớn: "Cùn", "Mẻ", "Bén", "Bén vãi". Càng bén thì càng dễ 1 hit kill.
 * **Độ Cứng:** Áp dụng cho tất cả các vũ khí. Có 4 mức độ từ nhỏ đến lớn: "Mềm", "Giòn", "Cứng", "Cứng vãi". Càng cứng thì càng lâu hư khi sử dụng, nhanh làm hỏng giáp đối phương hoặc gây bất tỉnh.
-* **Chất Lượng:** **Độ bén** và **Độ cứng** giảm theo số lần sử dụng. Ví dụ, khi đòn đánh của mình bị đỡ khoảng 1 chục lần gì đó, thì vũ khí sẽ bớt cứng 1 tí. **Chất Lượng** của vũ khí sẽ quyết định sau bao nhiêu lần thì **Độ bén** & **Độ cứng** sẽ bị giảm cấp.
+* **Chất Lượng:** **Độ bén** và **Độ cứng** giảm theo số lần sử dụng. Ví dụ, khi đòn đánh của mình bị đỡ khoảng 1 chục lần gì đó, thì vũ khí sẽ bớt cứng 1 tí. **Chất Lượng** của vũ khí quyết định sau bao nhiêu lần thì **Độ bén** & **Độ cứng** sẽ bị giảm cấp. **Chất Lượng** có 4 cấp "Cùi", "Thường", "Xịn", "Xịn vãi".
 * **Trọng Lượng:** Áp dụng cho tất cả các loại vũ khí. Tỉ lệ giữa Độ Trâu/Trọng lượng càng nhỏ thì ra đòn càng nhanh. Nhanh hay chậm còn tuỳ vào phản ứng của người chơi, nhưng tỉ lệ đó càng nhỏ thì người chơi càng đỡ phải canh khi ra đòn (tức là sẽ dễ chơi hơn).
 
 Đối với giáp, khiên, có 4 chỉ số:
 
 * **Độ Cứng:** Nếu độ cứng lớn hơn hoặc bằng vũ khí đánh vào thì mới có tác dụng đỡ, còn không thì sẽ chịu full tác động cũa hit đó (bị thương hay chết luôn)
-* **Mức che phủ:** Mức che phủ quyết định chance đỡ của nhân vật. Ví dụ, 1 cái áo giáp thi mức che phủ là 60% thì tức là 60% đòn đánh của đối phương sẽ bị chặn bởi món đồ (còn chặn có được hay không thì tuỳ vào tương quan độ cứng của món đồ và vũ khí). Mức che phủ sẽ khác nhau tuỳ loại đồ: ví dụ 1 cái bao tay thì mức che phủ là 10%, 1 cái nón thì mức che phủ là 20% etc. etc. vậy nó mới thực tế.
+* **Mức che phủ:** Mức che phủ quyết định chance đỡ của nhân vật. Ví dụ, 1 cái áo giáp thi mức che phủ là 60% thì tức là 60% đòn đánh của đối phương sẽ bị chặn bởi món đồ (còn chặn có được hay không thì tuỳ vào tương quan độ cứng của món đồ và vũ khí). Mức che phủ sẽ khác nhau tuỳ loại đồ: ví dụ 1 cái bao tay thì mức che phủ giao động từ 6% - 10%, 1 cái nón thì mức che phủ giao động từ 10% - 20% etc. etc. vậy nó mới thực tế.
 * **Chất Lượng:** Tác dụng giống như đối với vũ khí.
 * **Trọng Lượng:** Nếu là trang phục thì sẽ ảnh hưởng tốc độ di chuyển, còn nếu là khiên thì sẽ tác dụng giống với vũ khí (càng nhẹ càng dễ chơi)
 
