@@ -4,6 +4,10 @@ Game không có khái niệm hit point (i.e. ăn bao nhiu hit thì chết), mà 
 
 Mỗi lần ăn 1 hit, chỉ số này sẽ bắt đầu giảm dần đến 1 ngưỡng nhất định (tuỳ stats của nhân vật) thì nhân vật sẽ chết và gameover (giống như là mày bị đâm 1 phát thì mất máu dần dần cho tới lúc bất tỉnh rồi chết ngắc). Ăn càng nhiều hit thì càng giảm nhanh (giống như là bị đâm càng nhiều vết thì mất máu càng lẹ) và có khả năng đâm 1 nhát chết luôn (đâm trúng chỗ hiểm).
 
+# Cách đánh:
+
+Không phải click chuột liên tục là đánh, mà khi đối phương ra đòn, hoặc có cơ hội cho mình ra đòn, đối tượng ra đòn/đỡ đòn sẽ sáng lên, va mình phải click/tap vô đối tượng để đỡ/ra đòn. Chỉ khi sáng thì click vô mới có hiệu lực. Tuỳ theo chỉ số của trang bị và chỉ số của nhân vật/đối phương mà thời gian hiển thị nhanh chậm khác nhau, từ đó quyết định trận đánh là dễ hay khó. Cầm đồ cùi mà đánh đối thủ mạnh, hoặc cầm đồ mạnh nhưng quá sức cũng khó mà đánh thắng được.
+
 # Hệ thống vũ khí
 
 Mỗi vũ khí có 4 chỉ số: "Độ bén", "Độ cứng", "Chất Lượng", và "Trọng lượng".
@@ -17,14 +21,14 @@ Mỗi vũ khí có 4 chỉ số: "Độ bén", "Độ cứng", "Chất Lượng"
 
 Đối với giáp, khiên, có 4 chỉ số:
 
-* **Độ Cứng:** Nếu độ cứng lớn hơn hoặc bằng vũ khí đánh vào thì mới có tác dụng đỡ, còn không thì sẽ chịu full tác động cũa hit đó (bị thương hay chết luôn)
-* **Mức che phủ:** Mức che phủ quyết định chance đỡ của nhân vật. Ví dụ, 1 cái áo giáp thi mức che phủ là 60% thì tức là 60% đòn đánh của đối phương sẽ bị chặn bởi món đồ (còn chặn có được hay không thì tuỳ vào tương quan độ cứng của món đồ và vũ khí). Mức che phủ sẽ khác nhau tuỳ loại đồ: ví dụ 1 cái bao tay thì mức che phủ giao động từ 6% - 10%, 1 cái nón thì mức che phủ giao động từ 10% - 20% etc. etc. vậy nó mới thực tế.
-* **Chất Lượng:** Tác dụng giống như đối với vũ khí.
-* **Trọng Lượng:** Nếu là trang phục thì sẽ ảnh hưởng tốc độ di chuyển, còn nếu là khiên thì sẽ tác dụng giống với vũ khí (càng nhẹ càng dễ chơi)
+* **Độ Cứng:** Nếu độ cứng lớn hơn hoặc bằng vũ khí đánh vào thì mới có tác dụng đỡ, còn không thì sẽ chịu full tác động cũa hit đó (bị thương hay chết luôn).
+
+* **Mức che phủ:** Mức che phủ quyết định chance đỡ của nhân vật. Ví dụ, 1 món đồ có mức che phủ là 40% thì tức là 40% đòn đánh của đối phương sẽ bị chặn bởi món đồ (còn chặn có được hay không thì tuỳ vào tương quan độ cứng của món đồ và vũ khí). Mức che phủ sẽ khác nhau tuỳ loại đồ: ví dụ 1 cái bao tay thì mức che phủ giao động từ 6% - 10%, 1 cái nón thì mức che phủ giao động từ 10% - 20% etc. etc. vậy nó mới thực tế. Mức che phủ này hoạt động 1 cách bị động, tức là sẽ được tính tới khi mà mày không bấm kịp để đỡ đòn khi mà đối phương sáng lên.
+
+* **Chất Lượng:** Tác dụng giống như đối với vũ khí. 
+
+* **Trọng Lượng:** Nếu là trang phục thì sẽ ảnh hưởng tốc độ di chuyển, còn nếu là khiên thì sẽ tác dụng giống với vũ khí (càng nhẹ càng dễ chơi).
 
 
 **Chất lượng** quyết định vũ khí/giáp khiên có đáng giá hay không, tại vì chất lượng cao, xài được lâu thì mới đủ dùng trong trận đánh lớn, nhiều kẻ địch. Khi vũ khí hỏng hay giáp hỏng thì cầm chắc là chết (vì không đỡ được cũng không đánh được).
 
-# Cách đánh:
-
-Không phải click chuột liên tục là đánh, mà khi đối phương ra đòn, hoặc có cơ hội cho mình ra đòn, đối tượng ra đòn/đỡ đòn sẽ sáng lên, va mình phải click/tap vô đối tượng để đỡ/ra đòn. Chỉ khi sáng thì click vô mới có hiệu lực. Tuỳ theo chỉ số của trang bị và chỉ số của nhân vật/đối phương mà thời gian hiển thị nhanh chậm khác nhau, từ đó quyết định trận đánh là dễ hay khó. Cầm đồ cùi mà đánh đối thủ mạnh, hoặc cầm đồ mạnh nhưng quá sức cũng khó mà đánh thắng được.
