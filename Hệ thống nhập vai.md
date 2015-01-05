@@ -47,3 +47,5 @@ Mỗi vũ khí có 4 chỉ số: "Độ bén", "Độ cứng", "Chất Lượng"
 * **Chất Lượng:** Tác dụng giống như đối với vũ khí. 
 
 * **Trọng Lượng:** Nếu là trang phục thì sẽ ảnh hưởng tốc độ di chuyển, còn nếu là khiên thì sẽ tác dụng giống với vũ khí (càng nhẹ càng dễ chơi).
+
+# Phật tính
