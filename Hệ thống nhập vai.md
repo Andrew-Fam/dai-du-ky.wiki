@@ -36,7 +36,7 @@ Mỗi vũ khí có 4 chỉ số: "Độ bén", "Độ cứng", "Chất Lượng"
 
 * **Chất Lượng:** **Độ bén** và **Độ cứng** giảm theo số lần sử dụng. Ví dụ, khi đòn đánh của mình bị đỡ khoảng 1 chục lần gì đó, thì vũ khí sẽ bớt cứng 1 tí. **Chất Lượng** của vũ khí quyết định sau bao nhiêu lần thì **Độ bén** & **Độ cứng** sẽ bị giảm. 
 
-* **Trọng Lượng:** Áp dụng cho tất cả các loại vũ khí. Tỉ lệ giữa Độ Trâu/Trọng lượng càng nhỏ thì ra đòn càng nhanh. Nhanh hay chậm còn tuỳ vào phản ứng của người chơi, nhưng tỉ lệ đó càng nhỏ thì người chơi càng đỡ phải canh khi ra đòn (tức là sẽ dễ chơi hơn).
+* **Trọng Lượng:** Áp dụng cho tất cả các loại vũ khí. Tỉ lệ giữa Sức mạnh/Trọng lượng càng nhỏ thì ra đòn càng nhanh. Nhanh hay chậm còn tuỳ vào phản ứng của người chơi, nhưng tỉ lệ đó càng nhỏ thì người chơi càng đỡ phải canh khi ra đòn (tức là sẽ dễ chơi hơn).
 
 Đối với giáp, khiên, có 4 chỉ số:
 
