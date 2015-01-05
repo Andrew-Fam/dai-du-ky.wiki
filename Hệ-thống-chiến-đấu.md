@@ -1,0 +1,31 @@
+# Không có hit point
+
+Game không có khái niệm hit point (i.e. ăn bao nhiu hit thì chết), mà có 1 chỉ số gọi là "Mức tỉnh táo".
+
+Mỗi lần ăn 1 hit, chỉ số này sẽ giảm dần, và có khả năng 1 hit chết luôn. Ăn càng nhiều hit thì càng giảm nhanh. 
+
+Khi giảm đến 1 ngưỡng nhất định (tuỳ stats của nhân vật) thì nhân vật sẽ chết và gameover.
+
+# Hệ thống vũ khí
+
+Mỗi vũ khí có 3 chỉ số: "Độ bén"/"Độ cứng", "Chất Lượng", và "Trọng lượng".
+
+* **Độ Bén:** Áp dụng cho các vũ khí có lưỡi hoặc mũi (dao, kiếm, rìu, tên etc.) Có 4 mức độ từ nhỏ đến lớn: "Cùn", "Mẻ", "Bén", "Bén vãi". Càng bén thì càng dễ 1 hit kill.
+* **Độ Cứng:** Áp dụng cho tất cả các vũ khí. Có 4 mức độ từ nhỏ đến lớn: "Mềm", "Giòn", "Cứng", "Cứng vãi". Càng cứng thì càng lâu hư khi sử dụng, nhanh làm hỏng giáp đối phương hoặc gây bất tỉnh.
+* **Chất Lượng:** **Độ bén** và **Độ cứng** giảm theo số lần sử dụng. Ví dụ, khi đòn đánh của mình bị đỡ khoảng 1 chục lần gì đó, thì vũ khí sẽ bớt cứng 1 tí. **Chất Lượng** của vũ khí sẽ quyết định sau bao nhiêu lần thì **Độ bén** & **Độ cứng** sẽ bị giảm cấp.
+* **Trọng Lượng:** Áp dụng cho tất cả các loại vũ khí. Tỉ lệ giữa Độ Trâu/Trọng lượng càng nhỏ thì ra đòn càng nhanh. Nhanh hay chậm còn tuỳ vào phản ứng của người chơi, nhưng tỉ lệ đó càng nhỏ thì người chơi càng đỡ phải canh khi ra đòn (tức là sẽ dễ chơi hơn).
+
+Đối với giáp, khiên, có 4 chỉ số:
+
+* **Độ Cứng:** Nếu độ cứng lớn hơn hoặc bằng vũ khí đánh vào thì mới có tác dụng đỡ, còn không thì sẽ chịu full tác động cũa hit đó (bị thương hay chết luôn)
+* **Mức che phủ:** Mức che phủ quyết định chance đỡ của nhân vật. Ví dụ, 1 cái áo giáp thi mức che phủ là 60% thì tức là 60% đòn đánh của đối phương sẽ bị chặn bởi món đồ (còn chặn có được hay không thì tuỳ vào tương quan độ cứng của món đồ và vũ khí). Mức che phủ sẽ khác nhau tuỳ loại đồ: ví dụ 1 cái bao tay thì mức che phủ là 10%, 1 cái nón thì mức che phủ là 20% etc. etc. vậy nó mới thực tế.
+* **Chất Lượng:** Tác dụng giống như đối với vũ khí.
+* **Trọng Lượng:** Nếu là trang phục thì sẽ ảnh hưởng tốc độ di chuyển, còn nếu là khiên thì sẽ tác dụng giống với vũ khí (càng nhẹ càng dễ chơi)
+
+
+**Chất lượng** quyết định vũ khí/giáp khiên có đáng giá hay không, tại vì chất lượng cao, xài được lâu thì mới đủ dùng trong trận đánh lớn, nhiều kẻ địch. Khi vũ khí hỏng hay giáp hỏng thì cầm chắc là chết (vì không đỡ được cũng không đánh được).
+
+# Cách đánh:
+
+Không phải click chuột liên tục là đánh, mà khi đối phương ra đòn, hoặc có cơ hội cho mình ra đòn, sẽ có biểu tượng (hot-spot) hiện lên trên màn hình ở vị trí bất kỳ để mình tap vô để đỡ/ra đòn. Tuỳ theo chỉ số của trang bị và chỉ số của nhân vật/đối phương mà hot-spot sẽ to nhỏ và thời gian hiển thị nhanh chậm khác nhau, từ đó quyết định trận đánh là dễ hay khó. Cầm đồ cùi mà 
+
