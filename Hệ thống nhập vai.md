@@ -1,8 +1,8 @@
 # Mức tỉnh táo
 
-Game không có khái niệm hit point (i.e. ăn bao nhiu hit thì chết), mà có 1 chỉ số gọi là "Mức tỉnh táo".
+Tựa tựa như hp trong mấy trò khác. Có khác là nó sẽ giảm dần và phục hồi dần tuỳ hoạt động của mày chứ không giảm nhát một (như khi bị đánh 1 cái trong mấy trò khác) hoặc tăng nhát một (như khi uống bình máu trong mấy trò khác).
 
-Mỗi lần ăn 1 hit, chỉ số này sẽ bắt đầu giảm dần đến 1 ngưỡng nhất định (tuỳ stats của nhân vật) thì nhân vật sẽ chết và gameover (giống như là mày bị đâm 1 phát thì mất máu dần dần cho tới lúc bất tỉnh rồi chết ngắc). Ăn càng nhiều hit thì càng giảm nhanh (giống như là bị đâm càng nhiều vết thì mất máu càng lẹ) và có khả năng đâm 1 nhát chết luôn (đâm trúng chỗ hiểm).
+Mỗi lần ăn 1 hit, chỉ số này sẽ bắt đầu giảm dần (liên tục) cho đến 1 ngưỡng nhất định (tuỳ stats của nhân vật) thì nhân vật sẽ chết và gameover (giống như là mày bị đâm 1 phát thì mất máu dần dần cho tới lúc bất tỉnh rồi chết ngắc). Ăn càng nhiều hit thì càng giảm nhanh (giống như là bị đâm càng nhiều vết thì mất máu càng lẹ) và có khả năng đâm 1 nhát chết luôn (đâm trúng chỗ hiểm).
 
 # Cách đánh:
 
