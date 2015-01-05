@@ -2,9 +2,7 @@
 
 Game không có khái niệm hit point (i.e. ăn bao nhiu hit thì chết), mà có 1 chỉ số gọi là "Mức tỉnh táo".
 
-Mỗi lần ăn 1 hit, chỉ số này sẽ giảm dần, và có khả năng 1 hit chết luôn. Ăn càng nhiều hit thì càng giảm nhanh. 
-
-Khi giảm đến 1 ngưỡng nhất định (tuỳ stats của nhân vật) thì nhân vật sẽ chết và gameover.
+Mỗi lần ăn 1 hit, chỉ số này sẽ bắt đầu giảm dần đến 1 ngưỡng nhất định (tuỳ stats của nhân vật) thì nhân vật sẽ chết và gameover (giống như là mày bị đâm 1 phát thì mất máu dần dần cho tới lúc bất tỉnh rồi chết ngắc). Ăn càng nhiều hit thì càng giảm nhanh (giống như là bị đâm càng nhiều vết thì mất máu càng lẹ) và có khả năng đâm 1 nhát chết luôn (đâm trúng chỗ hiểm).
 
 # Hệ thống vũ khí
 
@@ -28,4 +26,3 @@ Mỗi vũ khí có 3 chỉ số: "Độ bén"/"Độ cứng", "Chất Lượng",
 # Cách đánh:
 
 Không phải click chuột liên tục là đánh, mà khi đối phương ra đòn, hoặc có cơ hội cho mình ra đòn, đối tượng ra đòn/đỡ đòn sẽ sáng lên, va mình phải click/tap vô đối tượng để đỡ/ra đòn. Chỉ khi sáng thì click vô mới có hiệu lực. Tuỳ theo chỉ số của trang bị và chỉ số của nhân vật/đối phương mà thời gian hiển thị nhanh chậm khác nhau, từ đó quyết định trận đánh là dễ hay khó. Cầm đồ cùi mà đánh đối thủ mạnh, hoặc cầm đồ mạnh nhưng quá sức cũng khó mà đánh thắng được.
-
