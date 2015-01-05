@@ -53,3 +53,5 @@ Mỗi vũ khí có 4 chỉ số: "Độ bén", "Độ cứng", "Chất Lượng"
 Giết người nhiều, đánh người vô cớ, ăn thịt, chọn giải pháp bạo lực thì Phật tính giảm. Chọn giải pháp hoà bình, giúp người, ăn chay, bố thí nhiều thì Phật tính tăng. Phật tính đủ cao thì sẽ được 1 số bonus trong các nhiệm vụ và unlock được 1 chuỗi nhiệm vụ thỉnh kinh đặc biệt và Niết Bàn ending.
 
 Các cấp độ Phật tính được chia theo hệ thống thứ bậc của phật giáo (chú tiểu, trụ trì, a la hán, tỳ kheo v.v. cái này phải nghiên cứu chính xác thêm). Mỗi cấp bậc sẽ có thêm bonus khác nhau. Để unlock 1 cấp bậc, phải thực hiện 1 nhiệm vụ của cấp bậc đó.
+
+Hệ thống Phật tính mở ra 2 hướng chơi cho mày: 1 là làm giang hồ giết người như nghoé, 2 là làm sư thầy chuyên giải quyết bằng lời nói.
