@@ -21,8 +21,8 @@ Chỉ số căn bản:
 
 Chỉ số chiến đấu:
 
-* **Tốc độ:** Bị ảnh hưởng bởi **Trọng lượng** của vũ khí/khiên và **Sức mạnh** của mày.
-* **Độ chính sác:** Bị ảnh hưởng bởi **Sức mạnh** và **Mức tỉnh táo**. Chỉ số này càng cao thì tỉ lệ ra đòn gây sát thương càng lớn.
+* **Tốc độ:** Bị ảnh hưởng bởi **Trọng lượng** của vũ khí/khiên và **Sức mạnh** của mày. Quyết định thời gian sáng của mục tiêu.
+* **Độ chính sác:** Bị ảnh hưởng bởi **Sức mạnh** và **Mức tỉnh táo**. Chỉ số này càng cao thì tỉ lệ ra đòn có sát thương (tức là không bị đỡ) càng lớn.
 
 
 
