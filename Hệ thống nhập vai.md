@@ -1,4 +1,4 @@
-# Không có hit point
+# Mức tỉnh táo
 
 Game không có khái niệm hit point (i.e. ăn bao nhiu hit thì chết), mà có 1 chỉ số gọi là "Mức tỉnh táo".
 
@@ -7,6 +7,14 @@ Mỗi lần ăn 1 hit, chỉ số này sẽ bắt đầu giảm dần đến 1 n
 # Cách đánh:
 
 Không phải click chuột liên tục là đánh, mà khi đối phương ra đòn, hoặc có cơ hội cho mình ra đòn, đối tượng ra đòn/đỡ đòn sẽ sáng lên, va mình phải click/tap vô đối tượng để đỡ/ra đòn. Chỉ khi sáng thì click vô mới có hiệu lực. Tuỳ theo chỉ số của trang bị và chỉ số của nhân vật/đối phương mà thời gian hiển thị nhanh chậm khác nhau, từ đó quyết định trận đánh là dễ hay khó. Cầm đồ cùi mà đánh đối thủ mạnh, hoặc cầm đồ mạnh nhưng quá sức cũng khó mà đánh thắng được.
+
+# Chỉ số nhân vật:
+
+* **Sức mạnh:** 
+* **Sức bền:**
+* **Sức hồi phục:**
+* **Độ chính sác:**
+* **Mức tỉnh táo:**
 
 # Hệ thống vũ khí
 
