@@ -1,6 +1,9 @@
 ## Cửa Cờn
 
 ### Luyện võ với Đại Du.
+
+[Chế tạo](/#) gậy để luyện võ. Học cách đánh nhau căn bản. Nghe Đại Du dạy về cách đánh xỉu hoặc đánh chết.
+
 ### Cứu ba mẹ con.
 ### Mua đi bán lại
 ### Kẻ xấu xuất hiện
