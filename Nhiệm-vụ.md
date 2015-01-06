@@ -17,7 +17,6 @@
 
 ## Làng Phu Đông
 
-### Hỏi tội cường hào
 ### Tìm trầu
 ### Kết giao với nhà giàu
 ### Tìm trầu 2
