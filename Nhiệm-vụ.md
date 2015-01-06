@@ -1,4 +1,4 @@
-## Cửa Cờn
+## Đảo Cờn
 
 ### Luyện võ với Đại Du.
 
@@ -7,7 +7,9 @@
 ### Cứu ba mẹ con.
 ### Mua đi bán lại
 ### Kẻ xấu xuất hiện
+### Lên đường
 
+Nói chuyện với chủ tàu để đi thuyền vào đất liền. Mỗi lần đi về là mất tiền. Nếu giúp chủ tàu tìm được món đồ bị thất lạc trên đảo sẽ được dùng thuyền miễn phí.
 
 ## Ven Làng Phu Đông
 
