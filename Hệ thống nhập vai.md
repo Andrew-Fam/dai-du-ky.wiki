@@ -21,7 +21,8 @@ Chỉ số chiến đấu:
 Các hiệu ứng ảnh hưởng đến chỉ số:
 
 * **Chảy máu:** giảm dần **Mức tỉnh táo** theo thời gian. Có thể dùng item cầm máu để giải.
-* **Gãy xương:** giảm sức mạnh và sức bền ngay lập tức, phục hồi dần theo thời gian, có thể dùng item hoặc đi thầy thuốc để phục hồi nhanh hơn.
+* **Gãy xương:** giảm **Sức mạnh** và **Sức bền** ngay lập tức, phục hồi dần theo thời gian, có thể dùng item hoặc đi thầy thuốc để phục hồi nhanh hơn.
+* **Chấn động:** giảm **Mức tỉnh táo** ngay lập tức. Tuỳ **Sức hồi phuc** mà hồi phục nhanh hay chậm.
 
 # Hệ thống vũ khí
 
