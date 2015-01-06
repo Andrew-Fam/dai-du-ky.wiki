@@ -9,7 +9,7 @@
 ## Ven Làng Phu Đông
 
 ### Làm Lục Vân Tiên
-### Giúp dân giệt cướp lúa
+### Giúp dân diệt cướp lúa
 ### Nghề rèn 101
 ### Hỏi tội Cường hào
 ### Chúc thư của Đại Du
