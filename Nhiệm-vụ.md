@@ -11,7 +11,7 @@
 ### Làm Lục Vân Tiên
 ### Làm ơn mắc oán
 
-Thấy dân phải nộp lúa gạo cho 1 tên bá đạo, nghe lời của dân làng, đi diệt tên bá đạo. Diệt xong bị một lão già trong làng trách vì tên này dù ăn chặn của cải của dân nhưng do có nhiều thủ hạ nên đỡ cho dân làng khỏi bọn thổ phỉ. 
+Thấy dân phải nộp lúa gạo cho 1 tên bá đạo để nuôi thủ hạ, nghe lời của dân làng, đi diệt tên bá đạo. Diệt xong bị một lão già trong làng trách vì tên này dù ăn chặn của cải của dân nhưng do có nhiều thủ hạ nên đỡ cho dân làng khỏi bọn thổ phỉ. 
 
 "Xã hội tốt xấu gì cũng đã có trật tự của nó. Ngươi lại tự ý làm đảo lộn. Giúp bọn ta được 1 lần liệu có giúp được mãi không?"
 
