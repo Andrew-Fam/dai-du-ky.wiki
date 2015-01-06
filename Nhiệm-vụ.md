@@ -15,6 +15,8 @@ Thấy dân phải nộp lúa gạo cho 1 tên bá đạo, nghe lời của dân
 
 "Xã hội tốt xấu gì cũng đã có trật tự của nó. Ngươi lại tự ý làm đảo lộn. Giúp bọn ta được 1 lần liệu có giúp được mãi không?"
 
+
+### Tiêu trừ thổ phỉ
 ### Nghề rèn 101
 ### Hỏi tội Cường hào
 ### Chúc thư của Đại Du
