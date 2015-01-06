@@ -2,7 +2,7 @@
 
 ### Luyện võ với Đại Du.
 ### Cứu ba mẹ con.
-### Phát ruộng
+### Mua đi bán lại
 ### Kẻ xấu xuất hiện
 
 
