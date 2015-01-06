@@ -1,9 +1,3 @@
-# Mức tỉnh táo
-
-Tựa tựa như hp trong mấy trò khác. Có khác là nó sẽ giảm dần và phục hồi dần tuỳ hoạt động của mày chứ không giảm nhát một (như khi bị đánh 1 cái trong mấy trò khác) hoặc tăng nhát một (như khi uống bình máu trong mấy trò khác).
-
-Mỗi lần ăn 1 hit, chỉ số này sẽ bắt đầu giảm dần (liên tục) cho đến 1 ngưỡng nhất định (tuỳ stats của nhân vật) thì nhân vật sẽ chết và gameover (giống như là mày bị đâm 1 phát thì mất máu dần dần cho tới lúc bất tỉnh rồi chết ngắc). Ăn càng nhiều hit thì càng giảm nhanh (giống như là bị đâm càng nhiều vết thì mất máu càng lẹ) và có khả năng đâm 1 nhát chết luôn (đâm trúng chỗ hiểm).
-
 # Cách đánh:
 
 Không phải click chuột liên tục là đánh, mà khi đối phương ra đòn, hoặc có cơ hội cho mình ra đòn, đối tượng ra đòn/đỡ đòn sẽ sáng lên, va mình phải click/tap vô đối tượng để đỡ/ra đòn. Chỉ khi sáng thì click vô mới có hiệu lực. Tuỳ theo chỉ số của trang bị và chỉ số giữa mày và đối phương mà thời gian hiển thị nhanh chậm khác nhau, từ đó quyết định trận đánh là dễ hay khó. Cầm đồ cùi mà đánh đối thủ mạnh, hoặc cầm đồ mạnh nhưng quá sức cũng khó mà đánh thắng được vì thời gian sáng sẽ ngắn khó mà click kịp.
@@ -24,7 +18,10 @@ Chỉ số chiến đấu:
 * **Tốc độ:** Bị ảnh hưởng bởi **Trọng lượng** của vũ khí/khiên và **Sức mạnh** của mày. Quyết định thời gian sáng của mục tiêu.
 * **Độ chính sác:** Bị ảnh hưởng bởi **Sức mạnh** và **Mức tỉnh táo**. Chỉ số này càng cao thì tỉ lệ ra đòn có sát thương (tức là không bị đỡ) càng lớn.
 
+Các hiệu ứng ảnh hưởng đến chỉ số:
 
+* **Chảy máu:** giảm dần **Mức tỉnh táo** theo thời gian. Có thể dùng item cầm máu để giải.
+* **Gãy xương:** giảm sức mạnh và sức bền ngay lập tức, phục hồi dần theo thời gian, có thể dùng item hoặc đi thầy thuốc để phục hồi nhanh hơn.
 
 # Hệ thống vũ khí
 
