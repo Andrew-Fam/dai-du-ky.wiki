@@ -41,11 +41,20 @@ Bối cảnh: bên trong ngôi chùa xây dựng đàng hoàng, vắng vẻ. Xun
 NVC tỉnh dậy trong phòng nhỏ, đi ra ngoài phòng, gặp sư Đại Du.
 
 NVC: Đại sư, ta đang ở đâu?
-Đại Du: đey lừ Chùa XXX ở nước XXX. Ngươi đánh trận gần chết, may có đồ đệ ta đi đốn củi tìm thấy, đem về đây. Ngươi là người phương Bắc đúng không?
+
+Đại Du: đey lờ Chùa XXX ở nước XXX. Ngươi đánh trận gần chết, may có đồ đệ ta đi đốn củi tìm thấy, đem về đây. Ngươi là người phương Bắc đúng không?
+
 NVC: Đúng ta là người phương Bắc. Hai bên đang giao tranh, sao người lại cứu kẻ thù?
+
 Đại Du: Bắc nam đều là người. Thấy người nạn sao không cứu.
-NVC: Dù sao ta cũng không thể ở đây lâu. Quân nước ngươi chắc chắn đã biết ta ở đây. Từ đây về XXXX bao xa?
-Đại Du: Ngươi bây giờ đi có 10 bước cũng khó khăn. Cứ ở lại đây. Nơi tu hành thanh tịnh không sợ binh đao. Khi nào khoẻ hẳn ngươi muốn đi ta cũng không giữ. 
+
+NVC: Dù sao ta cũng không thể ở đây lâu. Quân nước Nam chắc chắn đã biết ta ở đây. Từ đây về XXXX bao xa?
+
+Đại Du: Ngươi bây giờ đi có 10 bước cũng khó khăn. Cứ ở lại đây. Nơi tu hành thanh tịnh không sợ binh đao. Khi nào khoẻ hẳn ngươi muốn đi ta cũng không giữ.
+
+Hết đoạn hội thoại. NVC tự do đi lại trong bản đồ Chùa XXX.
+
+
 
 
 
