@@ -38,24 +38,29 @@ Chuyển cảnh.
 
 Bối cảnh: bên trong ngôi chùa xây dựng đàng hoàng, vắng vẻ. Xung quanh là cây cối um tùm. Màu hơi sáng giống có nắng.
 
-NVC tỉnh dậy trong phòng nhỏ, đi ra ngoài phòng, gặp sư Đại Du.
+NVC tỉnh dậy trong phòng nhỏ, đi ra ngoài phòng, gặp sư Chụ chì
 
 NVC: Đại sư, ta đang ở đâu?
 
-Đại Du: đey lờ Chùa XXX ở nước XXX. Ngươi đánh trận gần chết, may có đồ đệ ta đi đốn củi tìm thấy, đem về đây. Ngươi là người phương Bắc đúng không?
+Chụ chì: đey lờ Chùa XXX ở nước XXX. Ngươi đánh trận gần chết, may có đồ đệ ta đi đốn củi tìm thấy, đem về đây. Ngươi là người phương Bắc đúng không?
 
 NVC: Đúng ta là người phương Bắc. Hai bên đang giao tranh, sao người lại cứu kẻ thù?
 
-Đại Du: Bắc nam đều là người. Thấy người nạn sao không cứu.
+Chụ chì: Bắc nam đều là người. Thấy người nạn sao không cứu.
 
 NVC: Dù sao ta cũng không thể ở đây lâu. Quân nước Nam chắc chắn đã biết ta ở đây. Từ đây về XXXX bao xa?
 
-Đại Du: Ngươi bây giờ đi có 10 bước cũng khó khăn. Cứ ở lại đây. Nơi tu hành thanh tịnh không sợ binh đao. Khi nào khoẻ hẳn ngươi muốn đi ta cũng không giữ.
+Trụ chì: Ngươi bây giờ đi có 10 bước cũng khó khăn. Cứ ở lại đây. Nơi tu hành thanh tịnh không sợ binh đao. Khi nào khoẻ hẳn ngươi muốn đi ta cũng không giữ.
 
 Hết đoạn hội thoại. NVC tự do đi lại trong bản đồ Chùa XXX.
 
+Nhiệm vụ: Tìm thầy thuốc trong chùa để chữa thương. Nói chuyện với NPC bất kỳ để hỏi. Một số NPC đòi làm một quest phụ rồi mới chỉ.
 
-
+NVC: Sư thầy cho ta hỏi ở đây có ai biết trị nội thương?
+Sư thây
+NVC: Có phải chú tiểu là người đã cứu ta?
+Đại Du: Thưa thí chủ chính là tôi.
+NVC: Ơn cứu mạng của ngươi ta nguyện báo đáp. Không biết ta có thể
 
 
 
