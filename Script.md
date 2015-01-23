@@ -22,7 +22,7 @@ NVP 1: Ngươi còn  không mau đi ta sẽ bỏ ngươi lại.
 
 Nhiệm vụ: rút lui lên núi.
 
-NVC: Ta không đành lòng bỏ lại NVP 2. 
+NVC: Tại sao lại bỏ lại NVP2? Không phải hai người la huynh đệ tốt sao? 
 
 NVP 1: Ta và NVP 2 đã sát cánh 15 năm nay. Ta biết hắn muốn chúng ta thoát thân là có ý đồ gì. Hãy lo cho tánh mạng của ngươi trước. Người chết đi còn có ích gì? Chưa rõ thực hư chuyện gì xảy ra ở bản doanh, nếu tất cả cùng chết, bọn ta không thể nhắm mắt.
 
@@ -37,6 +37,10 @@ Bối cảnh: Vách núi cao, đường đi hẹp, nhiều cây cối, chủ y�
 Đánh nhau với tầm 10 kẻ địch.
 
 Nhiệm vụ: Giết hết kẻ địch truy đuổi.
+
+NVP1: Ta sắp kiệt sức rồi. Tên ngươi là gì?
+
+NVC: Tại
 
 NVP 1 bị chết giữa trận.
 
