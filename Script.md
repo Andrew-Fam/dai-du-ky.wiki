@@ -10,7 +10,9 @@ Nhiệm vụ: Cố thủ thêm 2 phút.
  
 Đánh hết 2 phút, NVP 2 chạy lại:
 
-NVP 2: Nguy rồi. Không có bóng quân nào trong vòng 10 dặm cả?
+NVP 2: Nguy rồi. Ta vừa từ Doanh trại về đây. Không còn một bóng người.
+
+NVC: Không lẽ tướng quân đã thí mạng chúng ta ở đây sao?
 
 NVP 2: Chạy đi để ta cầm chân chúng.
 
