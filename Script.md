@@ -1,6 +1,6 @@
 ###Cảnh 1:
 
-Bối cảnh: Chiến trường, đồng trống, có mấy đụn đất. Trồi lên thụt xuống không nhiều. Xác lính, xác xe bể, xác ngựa chết. 
+Bối cảnh: Chiến trường, đồng trống, có mấy đụn đất. Trồi lên thụt xuống không nhiều. Xác lính, xác xe bể, xác ngựa chết. Co mấy lá cờ của hai bên cắm nghiêng ngả. Máu me be bét
 
 Nhân vật chính (NVC) là lính trẻ, đang đứng giữa chiến trường. 
 
