@@ -59,7 +59,7 @@ Hết đoạn hội thoại. NVC tự do đi lại trong bản đồ Chùa XXX.
 Nhiệm vụ: Tìm thầy thuốc trong chùa để chữa thương. Nói chuyện với NPC bất kỳ để hỏi. Một số NPC đòi làm một quest phụ rồi mới chỉ.
 
 NVC: Sư thầy cho ta hỏi ở đây có ai biết trị nội thương?
-Sư thây
+Sư thầy: Thí chủ hãy tìm chú tiểu Đại du, chính là người đã cứu thí chủ trong rừng.
 NVC: Có phải chú tiểu là người đã cứu ta?
 Đại Du: Thưa thí chủ chính là tôi.
 NVC: Ơn cứu mạng của ngươi ta nguyện báo đáp. Không biết ta có thể
