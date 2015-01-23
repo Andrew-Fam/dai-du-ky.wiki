@@ -4,13 +4,13 @@ Bối cảnh: Chiến trường, đồng trống, có mấy đụn đất. Trồ
 
 Nhân vật chính (NVC) là lính trẻ, đang đứng giữa chiến trường. 
 
-NVP 1: Ráng phòng thủ, theo kế hoạch thì quân chi viện sắp đến rồi
+NVP 1: Các huynh đệ hãy giữ vững phòng thủ, XXXX đã về báo tin theo kế hoạch thì quân chi viện sắp đến rồi
 
 Nhiệm vụ: Cố thủ thêm 2 phút.
  
 Đánh hết 2 phút, NVP 2 chạy lại:
 
-NVP 2: Chúng ta bị bỏ rơi rồi! Không có bóng quân nào trong vòng 10 dặm cả?
+NVP 2: Nguy rồi. Không có bóng quân nào trong vòng 10 dặm cả?
 
 NVP 2: Chạy đi để ta cầm chân chúng.
 
