@@ -12,7 +12,7 @@ Nhiệm vụ: Cố thủ thêm 2 phút.
 
 NVP 2: Nguy rồi. Ta vừa từ Doanh trại về đây. Không còn một bóng người.
 
-NVC: Không lẽ tướng quân đã thí mạng chúng ta ở đây sao?
+NVP 1: Không lẽ tướng quân đã thí mạng chúng ta ở đây sao?
 
 NVP 2: Chạy đi để ta cầm chân chúng. 
 
@@ -24,7 +24,7 @@ Nhiệm vụ: rút lui lên núi.
 
 NVC: Ta không đành lòng bỏ lại NVP 2. 
 
-NVP 1: Ta và NPC 2 đã sát cánh 15 năm nay. Ta biết hắn muốn chúng ta thoát thân là có ý đồ gì. Hãy lo cho tánh mạng của ngươi trước. Người chết đi còn có ích gì? Chưa rõ thực hư chuyện gì xảy ra ở bản doanh, nếu tất cả cùng chết, bọn ta không thể nhắm mắt.
+NVP 1: Ta và NVP 2 đã sát cánh 15 năm nay. Ta biết hắn muốn chúng ta thoát thân là có ý đồ gì. Hãy lo cho tánh mạng của ngươi trước. Người chết đi còn có ích gì? Chưa rõ thực hư chuyện gì xảy ra ở bản doanh, nếu tất cả cùng chết, bọn ta không thể nhắm mắt.
 
 đánh nhau mở đường Chạy đến cuối bản đồ, cố gắng giữ cho không chết. Trên đường chạy có thể nhặt đồ đạc từ xác chết.
 
