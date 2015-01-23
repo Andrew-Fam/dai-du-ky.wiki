@@ -40,9 +40,15 @@ Nhiệm vụ: Giết hết kẻ địch truy đuổi.
 
 NVP1: Ta sắp kiệt sức rồi. Tên ngươi là gì?
 
-NVC: Tại
+NVC: Tại hạ là NVC.
 
-NVP 1 bị chết giữa trận.
+NVP1: NVC đại hiệp, cảm ơn ngươi đã đánh cùng ta tới đây. Ta thấy ngươi bản lãnh cũng không tồi. Chỉ cần thời gian sẽ có thể trông cậy đc. Đừng chết ở đây. Hãy thay ta tìm ra sự thật. Đi đi!
+
+Nhiệm vụ: Đi theo pointer
+
+Nếu NVC còn ở lại đánh tiếp:
+
+NVP1: NVC to gan lại muốn cãi lệnh ta sao? Ta đã nói người chết đi không có ích! Ngươi không được chết ở đây!  Cút ngay!
 
 NVC máu gần hết, ngất xỉu.
 
