@@ -91,6 +91,9 @@ Vào trấn nhìn thấy quan quân tụ tập dân chúng:
 
 Quan: Gần đây có nhiều kẻ thù thất trận đã lánh về quanh trấn ta. Để đề phòng loạn lạc, thấy người lạ nói chuyện không giống người ở đây phải báo lại cho phòng binh ngay. Kẻ nào che dấu quân thù, tất chém.
 
+Dân chúng giải tán.
+
+Side Kick (SK): Ngươi không phải người ở đây. Đích thực là tàn quân phương Bắc? Giải hắn về phủ! 
 ### Luyện võ với Đại Du.
 
 [Chế tạo](/#) gậy để luyện võ. Học cách đánh nhau căn bản. Nghe Đại Du dạy về cách đánh xỉu hoặc đánh chết.
