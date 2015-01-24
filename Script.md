@@ -93,7 +93,10 @@ Quan: Gần đây có nhiều kẻ thù thất trận đã lánh về quanh tr�
 
 Dân chúng giải tán.
 
-Side Kick (SK): Ngươi không phải người ở đây. Đích thực là tàn quân phương Bắc? Giải hắn về phủ! 
+Đội trưởng phòng binh:  Ngươi không phải người ở đây. Đích thực là tàn quân phương Bắc? Giải hắn về phủ! 
+
+
+
 ### Luyện võ với Đại Du.
 
 [Chế tạo](/#) gậy để luyện võ. Học cách đánh nhau căn bản. Nghe Đại Du dạy về cách đánh xỉu hoặc đánh chết.
