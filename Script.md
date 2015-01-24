@@ -87,7 +87,9 @@ Tiểu Du: Bẩm thí chủ tôi chỉ biết chút ít y thuật học được
 
 Cổng làng to cao, nhiều nhà cửa sát nhau. Có lính gác cổng. Cờ nước Nam cắm trên cổng.
 
+Vào trấn nhìn thấy quan quân tụ tập dân chúng:
 
+Quan: Gần đây có nhiều kẻ thù thất trận đã lánh về quanh trấn ta. Để đề phòng loạn lạc, thấy người lạ nói chuyện không giống người ở đây phải báo lại cho phòng binh ngay. Kẻ nào che dấu quân thù, tất chém.
 
 ### Luyện võ với Đại Du.
 
