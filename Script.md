@@ -1,10 +1,10 @@
 ###Cảnh 1:
 
-Bối cảnh: Chiến trường, đồng trống, có mấy đụn đất. Trồi lên thụt xuống không nhiều. Xác lính, xác xe bể, xác ngựa chết. Co mấy lá cờ của hai bên cắm nghiêng ngả. Máu me be bét
+Bối cảnh: Chiến trường, doanh trại nhỏ, có mấy đụn đất. Trồi lên thụt xuống không nhiều. Xác lính, xác xe bể, xác ngựa chết. Lính quân A số lượng áp đảo. Có mấy lá cờ của bên B cắm nghiêng ngả. Máu me be bét
 
 Nhân vật chính (NVC) là lính trẻ, đang đứng giữa chiến trường. 
 
-NVP 1: Các huynh đệ hãy giữ vững phòng thủ, XXXX đã về báo tin theo kế hoạch thì quân chi viện sắp đến rồi
+NVP 1: Các huynh đệ hãy giữ vững phòng thủ, XXXX đã về đại bản doanh báo tin theo kế hoạch thì quân chi viện sắp đến rồi
 
 Nhiệm vụ: Cố thủ thêm 2 phút.
  
