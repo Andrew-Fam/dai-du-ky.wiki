@@ -186,6 +186,11 @@ Ket thuc dialog voi Dai Du.
 
 Max health phuc hoi lai nhu luc bat dau game.
 
+Di ra khoi nha Dai Du.
+
+Nhiem vu: Quay lai gap Dien Do.
+
+
 
 
 
