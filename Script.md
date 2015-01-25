@@ -145,26 +145,28 @@ NVC: Thật lắm lời.
 
 NVC: 
 
-####option 1: Tôi trên đường lên chùa XXXX gặp cướp bị thương nặng, may gặp được em của thầy là Tiểu Du cứu giúp. Cậu ta nói tôi tìm đến thầy để trị dứt thương.
+**option 1:** Tôi trên đường lên chùa XXXX gặp cướp bị thương nặng, may gặp được em của thầy là Tiểu Du cứu giúp. Cậu ta nói tôi tìm đến thầy để trị dứt thương.
 
-####option 2: Ta là người của ĐĐ, theo lệnh hắn đến đây để trị thương.
+**option 2:** Ta là người của ĐĐ, theo lệnh hắn đến đây để trị thương.
 
 ĐD:
 
-####(option 1): Vậy mời đại hiệp ngồi nghỉ chờ ta chế thuốc. Đại hiệp có vẻ không phải người ở đây, chẳng hay đường xa lên chùa có việc gì.
+**(option 1):** Vậy mời đại hiệp ngồi nghỉ chờ ta chế thuốc. Đại hiệp có vẻ không phải người ở đây, chẳng hay đường xa lên chùa có việc gì.
 
-####(option 2): Người của ĐĐ kẻ nào cũng lỗ mãng như nhau. Mau trả tiền rồi ngồi đó chờ ta trị thương. (End route)
+**(option 2):** Người của ĐĐ kẻ nào cũng lỗ mãng như nhau. Mau trả tiền rồi ngồi đó chờ ta trị thương. (End route)
 
 NVC:
 
-####(option 1 - 1): (Quan phủ đã ra lệnh truy nã quân nước B, ta nên dấu thân phận thì hơn) Tôi là người học võ, nghe danh chùa XXXX nên muốn tìm đến để học hỏi công phu, không ngờ gặp toán cướp quá hung hãn.
+**(option 1 - 1):** (Quan phủ đã ra lệnh truy nã quân nước B, ta nên dấu thân phận thì hơn) Tôi là người học võ, nghe danh chùa XXXX nên muốn tìm đến để học hỏi công phu, không ngờ gặp toán cướp quá hung hãn.
 ####(option 1 - 2): (Đây là anh của Tiểu Du, chắc cũng là người có lòng nhân, lại có vẻ thâm sâu. Ta nên nói thật có lẽ sẽ tốt hơn cho sau này) Tôi thật ra là người nước B, bị bại trận chạy lên núi, trên đường lên chùa thì ngất xỉu may được em trai của thầy cứu mạng, không có lẽ mạng này cũng không còn.
 
-####(option 2) - Route ended
+**(option 2)** - Route ended
 
 ĐD: 
 
-####(option 1 - 1):
+**(option 1 - 1 - 1):** Ngươi không qua mắt được ta đâu. Vết thương này không phải là loại binh khí bình thường. Có lẽ là loại kích đặc chủng của nước ta. Giọng nói của ngươi nghe qua ta cũng biết là người nước B. Ta đoán ngươi là tàn quân của nước B có sai không? - Quan hệ với ĐD -> 40/100
+
+**(option 1 - 2 - 2):**
 
 ĐĐ: Việc đó thì ta không chắc, NVC à Hô hô
 
