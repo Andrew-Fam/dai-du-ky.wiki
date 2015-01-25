@@ -137,6 +137,9 @@ NVC: (Đại Du là tên nào có vẻ công phu không tầm thường?)Đượ
 
 NVC: Thật lắm lời.
 
+
+Quan hệ NVC - Điền Đô -> 50/100.
+
 Đi khỏi lao, theo chỉ dẫn tìm đến nhà Đại Du.
 
 ###Cảnh 6: Nội thất nhà Đại Du
@@ -167,5 +170,5 @@ NVC:
 
 **(option 1 - 1 - 1):** Ngươi không qua mắt được ta đâu. Vết thương này không phải là loại binh khí bình thường. Có lẽ là loại kích đặc chủng của nước ta. Giọng nói của ngươi nghe qua ta cũng biết là người nước B. Ta đoán ngươi là tàn quân của nước B có sai không? - Quan hệ với ĐD -> 40/100
 
-**(option 1 - 2 - 2):** 
+**(option 1 - 2 - 2):** Ta cũng đã đoán ra. Nhìn vết thương và giọng nói của ngươi ta biết ngươi là tàn quân nước B rồi. 
 
