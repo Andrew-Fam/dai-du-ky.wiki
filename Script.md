@@ -44,7 +44,7 @@ Nhiệm vụ: Đi theo pointer
 
 Nếu NVC còn ở lại đánh tiếp:
 
-NVP1: NVC to gan lại muốn cãi lệnh ta sao? Ta đã nói người chết đi không có ích! Ngươi không được chết ở đây!  Cút ngay!
+NVP1: NVC to gan lại muốn cãi lệnh ta sao? Ta đã nói người chết đi không có ích! Ngươi không được chết ở đây! Cút ngay!
 
 NVC máu gần hết, ngất xỉu.
 
@@ -117,7 +117,7 @@ NVC: Úp úp mở mở thật rách việc. Đập đầu chết cho xong.
 
 NVC: Cái gì....? Là ngươi có liên quan?
 
-ĐT: 
+ĐT: Đúng là kẻ ngu. Ta có liên quan còn tiếp chuyện ngươi tới giờ? Nghe đây, việc trại XXXX bị giệt đều nằm trong mưu đồ của 
 
 ### Luyện võ với Đại Du.
 
