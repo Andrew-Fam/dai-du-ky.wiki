@@ -109,7 +109,15 @@ NVC: Thật lắm lời. Việc gì ta phải nghe theo lời kẻ địch?
 
 NVC: Ý ngươi là gì?
 
-ĐT: Ý là ngươi là kẻ ngu không biết ai bạn ai thù.   
+ĐT: Ý là ngươi là kẻ ngu không biết ai bạn ai thù.  
+
+NVC: Úp úp mở mở thật rách việc. Đập đầu chết cho xong.
+
+ĐT: Ngươi nghĩ trại XXXX là do ai chỉ điểm?
+
+NVC: Cái gì....? Là ngươi có liên quan?
+
+ĐT: 
 
 ### Luyện võ với Đại Du.
 
