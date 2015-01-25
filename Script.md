@@ -97,7 +97,7 @@ Chuyển cảnh.
 
 ###Cảnh 5: Nội thất huyện lao.
 
-Đội trưởng: Ngươi chắc chắn không phải loại binh sĩ cùi. Ban nãy nếu không phải vì ngươi đang bị nội thương lại không vũ khí thì bọn lính của ta không phải là đối thủ.
+Đội trưởng: Ngươi đúng không phải loại binh sĩ cùi. Ban nãy nếu không phải vì ngươi đang bị nội thương lại không vũ khí thì bọn lính của ta không phải là đối thủ.
 
 NVC: Muốn giết cứ giết. Nhiều lời.
 
@@ -105,9 +105,9 @@ NVC: Muốn giết cứ giết. Nhiều lời.
 
 NVC: Thật lắm lời. Việc gì ta phải nghe theo lời kẻ địch?
 
-ĐT: Việc đó thì ta không chắc. Hô hô
+ĐT: Việc đó thì ta không chắc, NVC à Hô hô
 
-NVC: Ý ngươi là gì?
+NVC: Ý ngươi là gì? Sao lại biết tên ta?
 
 ĐT: Ý là ngươi là kẻ ngu không biết ai bạn ai thù.  
 
