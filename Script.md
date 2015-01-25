@@ -158,7 +158,8 @@ NVC:
 NVC:
 
 **(option 1 - 1):** (Quan phủ đã ra lệnh truy nã quân nước B, ta nên dấu thân phận thì hơn) Tôi là người học võ, nghe danh chùa XXXX nên muốn tìm đến để học hỏi công phu, không ngờ gặp toán cướp quá hung hãn.
-####(option 1 - 2): (Đây là anh của Tiểu Du, chắc cũng là người có lòng nhân, lại có vẻ thâm sâu. Ta nên nói thật có lẽ sẽ tốt hơn cho sau này) Tôi thật ra là người nước B, bị bại trận chạy lên núi, trên đường lên chùa thì ngất xỉu may được em trai của thầy cứu mạng, không có lẽ mạng này cũng không còn.
+
+**(option 1 - 2):** (Đây là anh của Tiểu Du, chắc cũng là người có lòng nhân, lại có vẻ thâm sâu. Ta nên nói thật có lẽ sẽ tốt hơn cho sau này) Tôi thật ra là người nước B, bị bại trận chạy lên núi, trên đường lên chùa thì ngất xỉu may được em trai của thầy cứu mạng, không có lẽ mạng này cũng không còn.
 
 **(option 2)** - Route ended
 
@@ -166,5 +167,5 @@ NVC:
 
 **(option 1 - 1 - 1):** Ngươi không qua mắt được ta đâu. Vết thương này không phải là loại binh khí bình thường. Có lẽ là loại kích đặc chủng của nước ta. Giọng nói của ngươi nghe qua ta cũng biết là người nước B. Ta đoán ngươi là tàn quân của nước B có sai không? - Quan hệ với ĐD -> 40/100
 
-**(option 1 - 2 - 2):**
+**(option 1 - 2 - 2):** 
 
