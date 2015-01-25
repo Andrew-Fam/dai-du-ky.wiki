@@ -103,6 +103,13 @@ NVC: Muốn giết cứ giết. Nhiều lời.
 
 ĐT: Giết ngươi không phải việc của ta. Tình trạng ngươi bây giờ Chỉ cần ta đem ngươi giải đi   lao dịch không sớm thì muộn cũng kiệt sức mà chết. Ta có việc quan trọng dành cho ngươi.
 
+NVC: Thật lắm lời. Việc gì ta phải nghe theo lời kẻ địch?
+
+ĐT: Việc đó thì ta không chắc. Hô hô
+
+NVC: Ý ngươi là gì?
+
+ĐT: Ý là ngươi là kẻ ngu không biết ai bạn ai thù.   
 
 ### Luyện võ với Đại Du.
 
