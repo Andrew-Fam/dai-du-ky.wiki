@@ -97,7 +97,11 @@ Chuyển cảnh.
 
 ###Cảnh 5: Nội thất huyện lao.
 
-Đội trưởng: Ngươi chắc chắn không phải loại binh sĩ cùi. Ban nãy nếu không phải vì ngươi đang bị nội thương lại không vũ khí thì bọn lính của ta không phải là đối thủ. 
+Đội trưởng: Ngươi chắc chắn không phải loại binh sĩ cùi. Ban nãy nếu không phải vì ngươi đang bị nội thương lại không vũ khí thì bọn lính của ta không phải là đối thủ.
+
+NVC: Muốn giết cứ giết. Nhiều lời.
+
+ĐT: Giết ngươi không phải việc của ta. Tình trạng ngươi bây giờ Chỉ cần ta đem ngươi giải đi   lao dịch không sớm thì muộn cũng kiệt sức mà chết. Ta có việc quan trọng dành cho ngươi.
 
 
 ### Luyện võ với Đại Du.
