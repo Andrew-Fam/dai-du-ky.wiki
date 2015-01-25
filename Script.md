@@ -117,7 +117,33 @@ NVC: Úp úp mở mở thật rách việc. Đập đầu chết cho xong.
 
 NVC: Cái gì....? Là ngươi có liên quan?
 
-ĐT: Đúng là kẻ ngu. Ta có liên quan còn tiếp chuyện ngươi tới giờ? Nghe đây, việc trại XXXX bị giệt đều nằm trong mưu đồ của 
+ĐT: Đúng là kẻ ngu. Ta có liên quan còn tiếp chuyện ngươi tới giờ? Nghe đây, việc trại XXXX bị giệt đều nằm trong mưu đồ của XXXX. Hắn có âm mưu tạo phản, NVP1 & NVP2 đã manh nha biết được, nên bị hắn lên kế hoạch trừ khử mượn tay quân Nam. 
+
+NVC: Là đại tướng quân? Chuyện hoang đường. Ngươi là ai mà biết được? Lẽ nào ngươi là gián điệp?
+
+ĐT: Ngươi có vẻ phục hồi trí lực một chút rồi. Ta từng là người thuộc phủ gián nước B.
+
+NVC: Vậy còn nói ngươi không liên quan đến trại XXX?
+
+ĐT: Ta nói phủ gián nước B có liên quan đến phản tặc XXXX khi nào? Bọn ta làm việc cho nước B, tức là ta và ngươi đã từng có chung kẻ địch đấy. 
+
+NVC: Ngươi nói đã từng? Vậy rốt cuộc bây giờ ngươi theo phe nào? Nước N?
+
+ĐT: Ta theo phe Thống Nhất hội. 
+
+NVC: Cái đéo gì là thống nhất hội? Ngươi lảm nhảm gì vậy?
+
+ĐT: Ngươi nói ta nghe vua nước B hay chúa nước N tốt?
+
+NVC: Ta không quan tâm, chỉ biết nước N là kẻ thù, phải đánh!
+
+ĐT: Vậy ai la người đẩy ngươi vào chỗ chết? Còn ai la người cứu ngươi sống?
+
+NVC: Việc này... 
+
+ĐT: Trò tranh giành quyền lực của hai lão già này ta thật ngán ngẩm. Cùng là người X, cùng nói một thứ tiếng mà xem nhau nhu kẻ thù thề sống thề chết.
+
+
 
 ### Luyện võ với Đại Du.
 
