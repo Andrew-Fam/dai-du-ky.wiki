@@ -176,7 +176,16 @@ NVC:
 
 **(option 1 - 1 - 1):** Khong giau duoc nguoi. Chac nguoi muon nop ta cho quan phu de kiem them chut chao?Nhung ta den day la theo lenh cua DD. Dung lam kho' de~ ta, se tranh duoc rac roi. Tien chua tri. day, mau lam chuyen cua nguoi di. - Route ended.
 
-**(option 1 - 2 - 2):** Xin da ta thay.
+**(option 1 - 2 - 2):** Xin da ta thay. Day co chut tien` chac cung vua hon chi phi tri thuong mot it, mong thay nhan cho.
+
+Dai Du:
+
+**(option 1 - 2 - 2):** Khong sao, nguoi cu giu lay phong than. Mot minh noi dat khach, nguoi se con gap kho khan nhieu. Da may man thoat chet noi chien truong, mang nguoi cung lon day. Ta thay nguoi cong phu co ve khong toi. Sau nay co dip hay tim den ta, ta se co viec can den nguoi giup do. --> Quan He voi Dai Du 60/100.
+
+Ket thuc dialog voi Dai Du.
+
+Max health phuc hoi lai nhu luc bat dau game.
+
 
 
 
