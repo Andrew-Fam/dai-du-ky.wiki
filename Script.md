@@ -38,11 +38,7 @@ Bối cảnh: Vách núi cao, đường đi hẹp, nhiều cây cối, chủ y�
 
 Nhiệm vụ: Giết hết kẻ địch truy đuổi.
 
-NVP1: Ta sắp kiệt sức rồi. Tên ngươi là gì?
-
-NVC: Tại hạ là NVC.
-
-NVP1: NVC đại hiệp, cảm ơn ngươi đã đánh cùng ta tới đây. Ta thấy ngươi bản lãnh cũng không tồi. Chỉ cần thời gian sẽ có thể trông cậy đc. Đừng chết ở đây. Hãy thay ta tìm ra sự thật. Đi đi!
+NVP1: Ta sắp kiệt sức rồi. Cám ơn huynh đệ đã đánh cùng ta tới đây. Ta thấy ngươi bản lãnh cũng không tồi. Chỉ cần thời gian sẽ có thể trông cậy đc. Đừng chết ở đây. Hãy thay ta tìm ra sự thật. Đi đi!
 
 Nhiệm vụ: Đi theo pointer
 
