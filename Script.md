@@ -89,7 +89,7 @@ Quan: Gần đây có nhiều kẻ thù thất trận đã lánh về quanh tr�
 
 Dân chúng giải tán.
 
-Đội trưởng huyện binh:   Ngươi không phải người ở đây. Đích thực là tàn quân phương Bắc? Giải hắn về phủ! 
+Đội trưởng huyện binh: Ngươi không phải người ở đây. Đích thực là tàn quân phương Bắc? Giải hắn về phủ! 
 
 Vì không có vũ khí lại đang bị thương nên đánh mấy phát là ngất.
 
@@ -97,11 +97,11 @@ Chuyển cảnh.
 
 ###Cảnh 5: Nội thất huyện lao.
 
-Đội trưởng: Ngươi đúng không phải loại binh sĩ cùi. Ban nãy nếu không phải vì ngươi đang bị nội thương lại không vũ khí thì bọn lính của ta không phải là đối thủ.
+Đội trưởng: Ngươi chắc chắn không phải loại binh sĩ cùi. Ban nãy nếu không phải vì ngươi đang bị nội thương lại không vũ khí thì bọn lính của ta không phải là đối thủ.
 
 NVC: Muốn giết cứ giết. Nhiều lời.
 
-ĐT: Giết ngươi không phải việc của ta. Tình trạng ngươi bây giờ Chỉ cần ta đem ngươi giải đi   lao dịch không sớm thì muộn cũng kiệt sức mà chết. Ta có việc quan trọng dành cho ngươi.
+ĐT: Giết ngươi không phải việc của ta. Tình trạng ngươi bây giờ Chỉ cần ta đem ngươi giải đi lao dịch không sớm thì muộn cũng kiệt sức mà chết. Ta có việc quan trọng dành cho ngươi.
 
 NVC: Thật lắm lời. Việc gì ta phải nghe theo lời kẻ địch?
 
@@ -133,15 +133,15 @@ NVC: Ngươi nói đã từng? Vậy rốt cuộc bây giờ ngươi theo phe n�
 
 NVC: Cái đéo gì là thống nhất hội? Ngươi lảm nhảm gì vậy?
 
-ĐT: Ngươi nói ta nghe vua nước B hay chúa nước N tốt?
+ĐT: Ngươi nói ta nghe vua nước B hay chúa nước N tốt? Người nước B tốt hay người nước N tốt?
 
-NVC: Ta không quan tâm, chỉ biết nước N là kẻ thù, phải đánh!
+NVC: Ta không quan tâm, chỉ biết người nước N là kẻ thù, phải đánh!
 
 ĐT: Vậy ai la người đẩy ngươi vào chỗ chết? Còn ai la người cứu ngươi sống?
 
 NVC: Việc này... 
 
-ĐT: Trò tranh giành quyền lực của hai lão già này ta thật ngán ngẩm. Cùng là người X, cùng nói một thứ tiếng mà xem nhau nhu kẻ thù thề sống thề chết.
+ĐT: Trò tranh giành quyền lực của hai lão già này ta thật ngán ngẩm. Cùng là người X, cùng nói một thứ tiếng mà xem nhau nhu kẻ thù thề sống thề chết. Trẻ ranh như ngươi đẻ ra đã xem đồng bào phía nam là cừu thù, thật chẳng ra sao. Ta lưu lại ở nước N đã lâu, người xấu cũng nhiều như nước B, người tốt cũng nhiều như nước N, vậy mà bao nhiêu người phải bỏ mạng vì nội chiến vô bổ. Nay gặp được Thống Nhất hội, có các huynh đệ cùng chung chí hướng, là muốn phế bỏ hai vương triều N B để chấm dứt cuộc chiến vô nghĩa này, hợp sức dân tộc khi mà giặc phương Bắc đang lăm le bờ cõi đây. 
 
 
 
