@@ -170,7 +170,7 @@ NVC:
 
 **(option 1 - 1 - 1):** Ngươi không qua mắt được ta đâu. Vết thương này không phải là loại binh khí bình thường. Có lẽ là loại kích đặc chủng của nước ta. Con nua, Giọng nói của ngươi nghe qua ta cũng biết là người nước B. Ta đoán ngươi là tàn quân của nước B có sai không? - Quan hệ với ĐD -> 40/100
 
-**(option 1 - 2 - 2):** Ta cũng đã đoán ra. Nhìn vết thương và giọng nói của ngươi ta biết ngươi là tàn quân nước B rồi. Dung lo, ta se khong nop nguoi cho quan phu dau. Ra khoi chien truong thi chung ta deu la nguoi Nam ca. Va lai, em ta da cuu duoc nguoi, chac cung co co duyen.
+**(option 1 - 2 - 2):** Ta cũng đã đoán ra. Nhìn vết thương và giọng nói của ngươi ta biết ngươi là tàn quân nước B rồi. Dung lo, ta se khong nop nguoi cho quan phu dau. Ra khoi chien truong thi chung ta deu la nguoi Dai Viet ca. Va lai, em ta da cuu duoc nguoi, chac cung co co duyen.
 
 NVC: 
 
