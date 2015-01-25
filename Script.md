@@ -156,7 +156,7 @@ NVC:
 
 **(option 1):** Vậy mời đại hiệp ngồi nghỉ chờ ta chế thuốc. Đại hiệp có vẻ không phải người ở đây, chẳng hay đường xa lên chùa có việc gì.
 
-**(option 2):** Người của ĐĐ kẻ nào cũng lỗ mãng như nhau. Mau trả tiền rồi ngồi đó chờ ta trị thương. (End route)
+**(option 2):** Người của ĐĐ kẻ nào cũng lỗ mãng như nhau. Mau trả tiền rồi ngồi đó chờ ta trị thương. -> Quan he NVC - Dai Du -> 30/100(End route)
 
 NVC:
 
@@ -168,7 +168,15 @@ NVC:
 
 ĐD: 
 
-**(option 1 - 1 - 1):** Ngươi không qua mắt được ta đâu. Vết thương này không phải là loại binh khí bình thường. Có lẽ là loại kích đặc chủng của nước ta. Giọng nói của ngươi nghe qua ta cũng biết là người nước B. Ta đoán ngươi là tàn quân của nước B có sai không? - Quan hệ với ĐD -> 40/100
+**(option 1 - 1 - 1):** Ngươi không qua mắt được ta đâu. Vết thương này không phải là loại binh khí bình thường. Có lẽ là loại kích đặc chủng của nước ta. Con nua, Giọng nói của ngươi nghe qua ta cũng biết là người nước B. Ta đoán ngươi là tàn quân của nước B có sai không? - Quan hệ với ĐD -> 40/100
 
-**(option 1 - 2 - 2):** Ta cũng đã đoán ra. Nhìn vết thương và giọng nói của ngươi ta biết ngươi là tàn quân nước B rồi. 
+**(option 1 - 2 - 2):** Ta cũng đã đoán ra. Nhìn vết thương và giọng nói của ngươi ta biết ngươi là tàn quân nước B rồi. Dung lo, ta se khong nop nguoi cho quan phu dau. Ra khoi chien truong thi chung ta deu la nguoi Nam ca. Va lai, em ta da cuu duoc nguoi, chac cung co co duyen.
+
+NVC: 
+
+**(option 1 - 1 - 1):** Khong giau duoc nguoi. Chac nguoi muon nop ta cho quan phu de kiem them chut chao?Nhung ta den day la theo lenh cua DD. Dung lam kho' de~ ta, se tranh duoc rac roi. Tien chua tri. day, mau lam chuyen cua nguoi di. - Route ended.
+
+**(option 1 - 2 - 2):** Xin da ta thay.
+
+
 
