@@ -89,8 +89,15 @@ Quan: Gần đây có nhiều kẻ thù thất trận đã lánh về quanh tr�
 
 Dân chúng giải tán.
 
-Đội trưởng phòng binh:  Ngươi không phải người ở đây. Đích thực là tàn quân phương Bắc? Giải hắn về phủ! 
+Đội trưởng huyện binh:   Ngươi không phải người ở đây. Đích thực là tàn quân phương Bắc? Giải hắn về phủ! 
 
+Vì không có vũ khí lại đang bị thương nên đánh mấy phát là ngất.
+
+Chuyển cảnh.
+
+###Cảnh 5: Nội thất huyện lao.
+
+Đội trưởng: Ngươi chắc chắn không phải loại binh sĩ cùi. Ban nãy nếu không phải vì ngươi đang bị nội thương lại không vũ khí thì bọn lính của ta không phải là đối thủ. 
 
 
 ### Luyện võ với Đại Du.
