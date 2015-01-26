@@ -338,6 +338,10 @@ NVC: Haha, lợi hại hơn thì không chắc, nhưng tôi đã khoẻ lại r�
 
 NVC: Haha, được được, kể từ lúc lưu lạc đến đây, đã lâu tôi không có dịp chè chén thư giãn. Hôm nay quả là dịp tốt. Tôi sẽ trở lại ngay.
 
+**Nếu đã mất tiền để trị thương**
+
+Đại Du: Lại là ngươi. Hôm nay đã giết mấy mạng người?
+
 Nhiệm vụ: Mua rượu thịt từ quán Dạ Thanh
 
 ###Cảnh 9: Nội thất quán Dạ Thanh
