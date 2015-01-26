@@ -170,13 +170,13 @@ NVC:
 
 **(option 1 - 1 - 1):** Ngươi không qua mắt được ta đâu. Vết thương này không phải là loại binh khí bình thường. Có lẽ là loại kích đặc chủng của nước ta. Con nua, Giọng nói của ngươi nghe qua ta cũng biết là người nước B. Ta đoán ngươi là tàn quân của nước B có sai không? - Quan hệ với ĐD -> 40/100
 
-**(option 1 - 2 - 2):** Ta cũng đã đoán ra. Nhìn vết thương và giọng nói của ngươi ta biết ngươi là tàn quân nước B rồi. Dung lo, ta se khong nop nguoi cho quan phu dau. Ra khoi chien truong thi chung ta deu la nguoi Dai Viet ca. Va lai, em ta da cuu duoc nguoi, chac cung co co duyen.
+**(option 1 - 2 - 2):** Ta cũng đã đoán ra. Nhìn vết thương và giọng nói của ngươi ta biết ngươi là tàn quân nước B rồi. Đừng lo, ta sẽ không nộp ngươi cho quan phủ đâu. Ra khỏi chiến trường thì chúng ta đều là người Đại Việt cả. Em ta đã cứu được ngươi tất là có cơ duyên. 
 
 NVC: 
 
 **(option 1 - 1 - 1):** Khong giau duoc nguoi. Chac nguoi muon nop ta cho quan phu de kiem them chut chao?Nhung ta den day la theo lenh cua DD. Dung lam kho' de~ ta, se tranh duoc rac roi. Tien chua tri. day, mau lam chuyen cua nguoi di. - Route ended.
 
-**(option 1 - 2 - 2):** Xin da ta thay. Day co chut tien` chac cung vua hon chi phi tri thuong mot it, mong thay nhan cho.
+**(option 1 - 2 - 2):** Xin đội ơn thầy. Đây có chút tiền có lẽ đủ chi phí trị thương, xin gửi thầy.
 
 Dai Du:
 
@@ -188,7 +188,9 @@ Max health phuc hoi lai nhu luc bat dau game.
 
 Di ra khoi nha Dai Du.
 
-Nhiem vu: Quay lai gap Dien Do.
+Nhiệm vụ: quay lại gặp Điền Đô
+
+
 
 
 
