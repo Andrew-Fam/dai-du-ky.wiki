@@ -318,8 +318,11 @@ NVC: Ta sẽ suy nghĩ.
 
 Hết dialog.
 
+Journal entry: Ta nên làm gì? Hại ta là nước nhà, giúp ta lại là kẻ địch. Thật hài. Có lẽ ta nên lưu lại đây một thời gian. Đằng nào cũng không có lộ phí hồi hương. Khi nào thế ta mạnh lên, muốn đi muốn ở chắc không phải vấn đề. 
 
+À... có lẽ giờ là lúc tìm gặp thầy Đại Du. Ta đã khoẻ lại, cũng nên có lời cảm ơn...
 
+Xong. H trên minimap sẽ hiện lên 2 chấm, 1 chấm là nhà Khương Công, chấm còn lại là nhà Đại Du.
 
 
 
