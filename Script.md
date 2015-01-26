@@ -180,7 +180,7 @@ NVC:
 
 Dai Du:
 
-**(option 1 - 2 - 2):** Khong sao, nguoi cu giu lay phong than. Mot minh noi dat khach, nguoi se con gap kho khan nhieu. Da may man thoat chet noi chien truong, mang nguoi cung lon day. Ta thay nguoi cong phu co ve khong toi. Sau nay co dip hay tim den ta, ta se co viec can den nguoi giup do. --> Quan He voi Dai Du 60/100.
+**(option 1 - 2 - 2):** Khong sao, nguoi cu giu lay phong than. Mot minh noi dat khach, nguoi se con gap kho khan nhieu. Da may man thoat chet noi chien truong, mang nguoi cung lon day. Ta thay nguoi cong phu co ve khong toi.  Nếu muốn trả ơn, sau này có dịp hay tim den ta, ta se co viec can den nguoi giup do. --> Quan He voi Dai Du 60/100.
 
 Ket thuc dialog voi Dai Du.
 
