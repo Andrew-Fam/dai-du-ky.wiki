@@ -81,6 +81,11 @@ Tiểu  Du: Thưa thí chủ chính là tôi.
 NVC: Ơn cứu mạng của ngươi ta nguyện báo đáp. Giờ ta không thể lưu lại đây quá lâu. Chuyện binh biến không tiện gây rắc rối cho chủ tự. Tiếc là đang bị nội thương nặng. xin chú tiểu giúp ta trị thương.
 Tiểu Du: Bẩm thí chủ tôi chỉ biết chút ít y thuật học được từ đại huynh của tôi từ khi còn tại gia. thí chủ hãy tìm đến trấn XXX, hỏi thãm Đại Du, chính là anh trai của tôi. Hãy nói là Tiểu Du nhắn, sẽ được cứu giúp.
 
+
+Nhiệm vụ: Tìm đường đến Trấn XXX.
+
+Đi theo bản đồ Tiểu Du vẽ sẽ xuống đươc núi. Vào trấn XXX.
+
 ##Chương 1:
 
 ###Cảnh 4: Trấn XXX.
