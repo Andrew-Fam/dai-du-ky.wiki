@@ -297,7 +297,7 @@ NVC: Tướng quân? Không lẻ hắn là tên phản tặc?
 
 NVC: Vì vậy mà hắn nỡ hy sinh tánh mạng của cả vạn anh em, trong lúc nước ta đang cần quân chống các ngươi? Thật khốn nạn.
 
-ĐĐ: Ngươi thấy đó... tánh mạng của ngươi có nghĩa lý gì với nước ngươi chứ hả hô hô hô. Các ngươi suy cho cùng cùng chỉ là cái đinh cái búa trong tay chúng thôi. Bộ ngươi muốn quay lại làm trâu ngựa cho bọn chúng sao... Chi bằng ở lại đây làm phó cho ta. Thưởng phạt phân minh, há chẳng sướng sao hô hô hô.
+ĐĐ: Ngươi thấy đó... tánh mạng của ngươi có nghĩa lý gì với nước ngươi chứ hả hô hô hô. Các ngươi suy cho cùng cùng chỉ là con ốc cây đinh trong tay chúng thôi. Bộ ngươi muốn quay lại làm trâu ngựa cho bọn chúng sao... Chi bằng ở lại đây làm phó cho ta. Thưởng phạt phân minh, há chẳng sướng sao hô hô hô.
 
 NVC: Việc này.. Hãy để ta suy nghĩ thêm.
 
