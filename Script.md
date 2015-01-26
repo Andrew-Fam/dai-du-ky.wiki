@@ -188,11 +188,19 @@ Max health phuc hoi lai nhu luc bat dau game.
 
 Di ra khoi nha Dai Du.
 
-Nhiệm vụ: quay lại gặp Điền Đô mà tránh bị phát hiện.
+Nhiệm vụ: quay lại gặp Điền Đô
+
+Lính gác: Ngươi dòm ngó gì ở đây. Cút ngay
+
+NVC: Ta có chuyện cần gặp ĐĐ tổng binh.
+
+Lính gác: Còn ta cũng có chuyện cần làm với mẹ ngươi haha. Biến.
+
+Nhiệm vụ: Tìm cách vào trong phủ mà không bị lính phát hiện.
 
 Lẻn vào cổng sau điền trang khi lính gác nhìn sang hướng khác
 
-Điền Đô: Đã quay lại rồi sao con trai? Tốt. Tưởng ngươi sẽ trốn, có vẻ đã biết thời thế hơn chút rồi đấy.
+Điền Đô: Đã quay lại rồi sao hả con trai? Tốt. Tưởng ngươi sẽ trốn, có vẻ đã biết thời thế hơn chút rồi đấy.
 
 NVC: Mau đưa ta vũ khí để giải quyết cho xong chuyện nào. 
 
@@ -200,7 +208,109 @@ NVC: Mau đưa ta vũ khí để giải quyết cho xong chuyện nào.
 
 NVC: Ta sẽ biết ơn nếu ngươi đi vào việc chính nhanh cho. Rốt cuộc ta phải giết là ai? Hình dáng ra sao? Ở nơi nào?
 
-ĐĐ: Ãn nói cho đàng hoàng. Bổn quan đáng tuổi cha chú ngươi. Trong đây là nhửng gì ngươi cần biết. Đọc xong huỷ ngay rồi thực hiên. Xong việc hãy quay lại tìm ta.
+ĐĐ: Ãn nói cho đàng hoàng. Bổn quan đáng tuổi cha chú ngươi. Trong đây là nhửng gì ngươi cần biết. Đọc xong huỷ ngay rồi thực hiên. Xong việc hãy quay lại tìm ta. Ta đã dặn tay chân mở cửa sau khi ngươi trở lại, hãy theo lối đó mà vào gặp ta.
+
+###Cảnh 7: Phòng binh trấn XXXX
+
+Nằm gần cổng thành, có hàng ngựa đứng ngoài. Có cổng gỗ to. Có lính đi lại bên trong / tập luyên. Có thang leo lên thành.
+
+Nhiệm vụ: Đột nhập phòng binh, giết phó tổng Khương Công.
+
+Bên ngoài trại có lão ăn mày. Lại cho tiền sẽ biết được Khương Công hay đi đến rạp hát vào ban đêm, đi theo có 2 hộ vệ, thường đến hôm sau mới quay lại.
+
+Đợi đến đêm, đi theo KC, vào rạp hát.
+
+###Cảnh 8: Nội thất rạp hát:
+
+
+Khương Công đi lên tầng trên vào 1 căn phòng, nghe tiếng động người lớn :)), 2 tên đứng ngoài. 
+
+Nhiệm vụ: Xuống nói chuyện với chủ rạp, kêu setup phòng cho 2 tên lính.
+
+Dùng số tiền được Điền Đô đưa khi giao nhiệm vụ.
+
+Nhiệm vụ: Lên nói chuyện với hai tên lính
+
+NVC: Nghe củng kích thích ha đại ca.
+
+Lính gác: Biến. Chọc điên ta cho một đao chết tươi.
+
+NVC: ...
+
+Người phục vụ phòng: Bẩm hai quan lớn, phòng Khương Công đại gia đặt cho hai quan lớn đã chuẩn bị xong rồi ạ.
+
+Lính gác 1: Sao bọn ta không nghe nói gì cả? Ngươi định dụ ta chắc? 
+
+Lính gác 2: Bọn ta không có dư ngân lượng đâuuuuu.
+
+Người phục vụ phòng: Khương Công đại gia đã trả hết chi phí rồi ạ. Đèn đã thắp, đào đã nở, Hai quan lớn cứ tự nhiên. Tôi xin phép.
+
+Lính gác 1: Uầy hôm nay số hưởng. 
+
+Lính gác 2: Tên kia, đứng ngoài đây thay bọn ta canh phòng. Thấy có gì khác thường phải vào báo ngay cho bọn ta biết. Lệnh của phòng binh, cải là chém. Nghe chửa.
+
+NVC: Dạ tiểu nhân không dám làm trái ý đại quan.
+
+2 tên lính rời khỏi cửa phòng. NVC vào phòng Khương Công đánh chết. Còn con gái trong phòng có thể giết chết luôn, không thì tha mạng, sau này sẽ có relationship :)).
+
+Khương Công: Thích khách to gan, nhào vô!
+
+đánh nhau gần chết.
+
+Khương Công: Ta có thù oán gì với ngươi? 
+
+NVC: Không thù không oán. Chỉ là công việc. Xin thứ lỗi.
+
+Chếm chết mệ nó luôn.
+
+Dương Tú: Xin tha mạng, xin tha mạng.
+
+NVC: 
+
+**option-1**: Chém luôn
+
+**option-2**: Ta không có can hệ gì tới ngươi. Chỉ cần nhớ, ngươi chưa thấy mặt ta, cũng chưa nghe giọng ta, và ta đã nhảy qua cửa sổ trốn, nghe chưa.
+   DT: Tôi biết rồi. Tôi không nghe không thấy gì hết. 
+ 
+
+Rời khỏi hiện trườngg. Đi ra khỏi rạp hát.
+
+Nhiệm vụ: quay về gặp Điền Đô
+
+Điền Đô: Làm tốt lắm. Ta đã nói là giữ lời. Ngươi có thể đi. Có điều...
+
+NVC: Lại điều gì nữa?
+
+ĐĐ: Việc ta cần nhờ đến ngươi vẫn còn. Nếu ngươi chịu ở lại giúp ta, chắc chắn sẽ không bị thiêt. Nhân dịp Khương Công đã bị ngươi xử, ta có một chức Phó tổng còn trống...
+
+NVC: Mua chuộc ta à, đời nào ta đi làm tay sai cho kẻ địch.
+
+ĐĐ: Chẳng phải ngươi vừa thưc hiện môt việc tày trời cho tao sao haha. Lại còn làm rất tốt nữa. Nói ta nghe, bây giờ ngươi quay về nước B, liệu có yên ổn? Ngươi coi như đã chết rồi. Ta biết việc xảy ra ở Trại XXXX các ngươi có nhiều khúc mắc. Ngươi là người thân cận với NVP 1 và NVP 2, ngươi nghỉ ngươi có thể có kết cục khác chúng sao hô hô hô. 
+
+NVC: Cái gì? sao ngươi..
+
+ĐĐ: Con trai còn non lắm hô hô hô. Chuyện Trại XXXX bị phục kích, đều là nằm trong kế hoạch của XXXX cả.
+
+NVC: Tướng quân? Không lẻ hắn là tên phản tặc?
+
+ĐĐ: Không hẳn. Theo ta biết, chỉ là chuyện tranh giành quyền quân nước ngươi thôi. Tai mắt của ta có mặt ở khắp nơi mà hô hô hô.
+
+NVC: Vì vậy mà hắn nỡ hy sinh tánh mạng của cả vạn anh em, trong lúc nước ta đang cần quân chống các ngươi? Thật khốn nạn.
+
+ĐĐ: Ngươi thấy đó... tánh mạng của ngươi có nghĩa lý gì với nước ngươi chứ hả hô hô hô. Các ngươi suy cho cùng cùng chỉ là cái đinh cái búa trong tay chúng thôi. Bộ ngươi muốn quay lại làm trâu ngựa cho bọn chúng sao... Chi bằng ở lại đây làm phó cho ta. Thưởng phạt phân minh, há chẳng sướng sao hô hô hô.
+
+NVC: Việc này.. Hãy để ta suy nghĩ thêm.
+
+ĐĐ: Được, ta không ép. Đây là chìa khoá căn nhà cũ của Khương Công. Ta đã cho người nhà hắn về quê cả rồi. Nếu ngươi nhận lời làm phó cho ta, hãy dùng nhà ấy.
+
+NVC: Ta sẽ suy nghĩ. 
+
+ĐĐ: Được rồi, ta không phiền ngươi nữa. Ta phải vào giải quyết công việc đây. Việc ta cần ngươi làm, sẽ có người liên lạc khi ngươi đã ở nhà Khương Công.
+
+Hết dialog.
+
+
+
 
 
 
