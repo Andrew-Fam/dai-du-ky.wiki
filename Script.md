@@ -338,7 +338,14 @@ NVC: Haha, được được, kể từ lúc lưu lạc đến đây, đã lâu 
 
 Nhiệm vụ: Mua rượu thịt từ quán Dạ Thanh
 
+###Cảnh 9: Nội thất quán Dạ Thanh
 
+Ồn ào náo nhiệt. Chỗ này lồng tiếng ăn uống muỗng nĩa vô.
 
+Chủ quán: ahâhha quý khách mời vào mời vào. Ăn ở đây hay đem về kiểu nào cũng có hết ạ è hhè hè.
 
+NVC: Ta cần mua mang đi. Bạn của ta đang đợi ở nhà.
 
+Chủ quán: E hè hè Vâng vâng, quý khách hãy sang quầy gọi món. Bọn đầu bếp sẽ làm ngay đây ạ.
+
+Chọn món. Tuỳ món mà đem về Đại Du sẽ có comment khác nhau. Lựa đúng món thì relationship sẽ tăng.
