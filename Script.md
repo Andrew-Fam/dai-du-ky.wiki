@@ -188,8 +188,19 @@ Max health phuc hoi lai nhu luc bat dau game.
 
 Di ra khoi nha Dai Du.
 
-Nhiệm vụ: quay lại gặp Điền Đô
+Nhiệm vụ: quay lại gặp Điền Đô mà tránh bị phát hiện.
 
+Lẻn vào cổng sau điền trang khi lính gác nhìn sang hướng khác
+
+Điền Đô: Đã quay lại rồi sao con trai? Tốt. Tưởng ngươi sẽ trốn, có vẻ đã biết thời thế hơn chút rồi đấy.
+
+NVC: Mau đưa ta vũ khí để giải quyết cho xong chuyện nào. 
+
+ĐĐ: Được. Có chí khí. Ta đã chuẩn bị một bộ binh khí nước B đem từ chiến trường về đây. Có khi ngươi cũng quen chủ của nó không chừng hô hô hô.
+
+NVC: Ta sẽ biết ơn nếu ngươi đi vào việc chính nhanh cho. Rốt cuộc ta phải giết là ai? Hình dáng ra sao? Ở nơi nào?
+
+ĐĐ: Ãn nói cho đàng hoàng. Bổn quan đáng tuổi cha chú ngươi. Trong đây là nhửng gì ngươi cần biết. Đọc xong huỷ ngay rồi thực hiên. Xong việc hãy quay lại tìm ta.
 
 
 
