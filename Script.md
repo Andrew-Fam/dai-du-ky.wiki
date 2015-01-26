@@ -1,3 +1,5 @@
+##Prologue:
+
 ###Cảnh 1:
 
 Bối cảnh: Chiến trường, doanh trại nhỏ, có mấy đụn đất. Trồi lên thụt xuống không nhiều. Xác lính, xác xe bể, xác ngựa chết. Lính quân A số lượng áp đảo. Có mấy lá cờ của bên B cắm nghiêng ngả. Máu me be bét
@@ -78,6 +80,8 @@ NVC: Có phải chú tiểu là người đã cứu ta?
 Tiểu  Du: Thưa thí chủ chính là tôi.
 NVC: Ơn cứu mạng của ngươi ta nguyện báo đáp. Giờ ta không thể lưu lại đây quá lâu. Chuyện binh biến không tiện gây rắc rối cho chủ tự. Tiếc là đang bị nội thương nặng. xin chú tiểu giúp ta trị thương.
 Tiểu Du: Bẩm thí chủ tôi chỉ biết chút ít y thuật học được từ đại huynh của tôi từ khi còn tại gia. thí chủ hãy tìm đến trấn XXX, hỏi thãm Đại Du, chính là anh trai của tôi. Hãy nói là Tiểu Du nhắn, sẽ được cứu giúp.
+
+##Chương 1:
 
 ###Cảnh 4: Trấn XXX.
 
