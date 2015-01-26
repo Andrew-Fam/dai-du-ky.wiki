@@ -328,7 +328,7 @@ Xong. H trên minimap sẽ hiện lên 2 chấm, 1 chấm là nhà Khương Côn
 Đến gặp Đại Du:
 
 
-** Nếu lần đầu nói chuyện với Đại Du theo đường 1 - 2 - 2 (Không mất tiền trị thương) **
+**Nếu lần đầu nói chuyện với Đại Du theo đường 1 - 2 - 2 (Không mất tiền trị thương):**
 
 Đại Du: Ngươi đã trở lại. Chắc là lợi hại hơn xưa? 
 
