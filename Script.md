@@ -327,12 +327,14 @@ Xong. H trên minimap sẽ hiện lên 2 chấm, 1 chấm là nhà Khương Côn
 
 Đến gặp Đại Du:
 
+
+** Nếu lần đầu nói chuyện với Đại Du theo đường 1 - 2 - 2 (Không mất tiền trị thương) **
+
 Đại Du: Ngươi đã trở lại. Chắc là lợi hại hơn xưa? 
 
 NVC: Haha, lợi hại hơn thì không chắc, nhưng tôi đã khoẻ lại rồi. Như đã hẹn, tôi đến để trả ơn thầy đây. Thầy có viêc gì cần giúp, xin cứ nói. 
 
 Đại Du: Ngươi ở đây ít lâu mà đã bắt đầu nói chuyện giống người N rồi... À, chuyện gì cần giúp à, ta cũng không có gì cần ngay bây giờ cả. Đã mất công đến đây, ở lại tiếp chuyện với ta cho đỡ buồn. Truyên trò mà thiếu cái ăn cái uống thì mất cả hay, ngươi hãy cầm ít ngân lượng đi đến quán Dạ Thanh mua ít rượu thịt về hai ta cùng nói chuyện. Ta cũng tò mò muốn biết mấy hôm nay ngươi sống ra sao.
-
 
 NVC: Haha, được được, kể từ lúc lưu lạc đến đây, đã lâu tôi không có dịp chè chén thư giãn. Hôm nay quả là dịp tốt. Tôi sẽ trở lại ngay.
 
