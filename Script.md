@@ -115,7 +115,7 @@ NVC: Việc ngươi muốn ta làm là gì?
 
 ĐĐ: Ám sát tên phó tổng ở trấn này.
 
-NVC: Hắn tranh giành mỹ nữ với ngươi sao?
+NVC: Giành gái?
 
 ĐĐ: Xàm ngôn. Đó không phải lý do. Tên này tính tình hung ác, không coi ai ra gì, chỉ toàn nhũng nhiễu dân trong trấn. Thật ra hắn muốn làm gì ta đây không can dự, nhưng gần đây hắn thường kiếm chuyện gây khó dễ ta, có vẻ muốn chiếm chức tổng binh của ta, thật là không biết trời cao đất dày. Ngặt nỗi hắn lại là con của Huyện quan, ta không thể ra tay trực tiếp. Tuy nhiên, nếu là một tên giặc nước B ám sát, thì sẽ chẳng ai nghi ngờ gì đến ta cả. Việc đồ sát quan quân nước N, chắc cũng hợp ý ngươi chứ hả?
 
