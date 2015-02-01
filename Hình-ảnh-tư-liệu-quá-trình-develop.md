@@ -2,3 +2,5 @@ Một số hình ảnh trong quá trình phát triển game
 
 ![](http://andrewfam.com/wp-content/uploads/2015/01/Screen-Shot-2015-01-31-at-2.12.57-am.png)
 Chiến trường đẫm máu
+
+![](https://scontent-a-sea.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/10968519_10204908185956824_6467804652527894349_n.jpg?oh=38ba051d1f5bdc3df02fc6f530ffdb22&oe=55583C91)
