@@ -1,8 +1,11 @@
 Một số hình ảnh trong quá trình phát triển game
 
+![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xfp1/t31.0-8/10496060_10205109546390709_8083112202983355804_o.jpg)
+Một góc làng quê.
 
 ![](http://andrewfam.com/wp-content/uploads/2015/02/Screen-Shot-2015-02-23-at-10.37.03-am.jpg)
 Đất nền làng quê - Bộ tileset hoàn chỉnh đầu tiên.
+
 ![](http://andrewfam.com/wp-content/uploads/2015/01/Screen-Shot-2015-01-31-at-2.12.57-am.png)
 Chiến trường đẫm máu
 
