@@ -415,4 +415,16 @@ Note: cách xưng hô giữa các nhân vật sẽ thay đổi tuỳ theo relati
 
 2 người ngồi vào phản bày mâm ra.
 
-Đại Du: Thế nào, đã vài hôm không gặp, 
+Đại Du: Thế nào, đã vài hôm không gặp, ngươi giờ đang sống ở đâu?
+
+NVC: Tôi vẫn lang bạt tá túc nhờ nhà dân làng thôi. Ăn uống thì ai cho gì ăn nấy, hoặc giúp người dân làng vài việc linh tinh để đổi lấy bữa cơm. Cũng may đên hôm nay vẫn sống phây phây thầy ạ. 
+
+Đại Du: Khà khà, mạng ngươi ta đã bảo là lớn lắm. Còn sống là còn làm nên chuyện. Chỉ sợ cái mạng ko còn thôi. À mà ngươi tên gì ấy nhỉ?
+
+NVC: Tôi tên là NVC thầy ạ. 
+
+Đại Du: Tên tốt tên tốt! Này NVC, ta thấy ngươi cũng ko phải người xấu, (tuy có hơi cục súc - nếu ban đầu đi route trả tiền trị thương) càng ko phải hạng phải lang thang đầu đường xó chợ như bây giờ. Ta đang cần 1 người giúp trông coi hiệu thuốc, và giúp ta những việc vặt trong làm ăn, ngươi biết đấy, chạy đi lấy nguyên liệu ở chỗ này, giao thuốc cho người bệnh ở nơi kia, đại khái thế. Hiện giờ ta chỉ có những việc ấy ngươi có thể giúp. Nếu ngươi ko chê, ta còn 1 căn phòng trống ở tầng trên. Ngươi có thể ở lại đây, sẽ có cơm ăn 3 bữa. Không cần phải trả lời ngay bây giờ, ngươi cứ suy nghĩ cho thấu đáo. Nào, mời!
+
+NVC: Mời thầy!!
+
+Cắt cảnh. Chuyển ra bên ngoài nhà Đại Du.
