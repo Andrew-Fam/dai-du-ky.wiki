@@ -423,8 +423,26 @@ NVC: Tôi vẫn lang bạt tá túc nhờ nhà dân làng thôi. Ăn uống thì
 
 NVC: Tôi tên là NVC thầy ạ. 
 
-Đại Du: Tên tốt tên tốt! Này NVC, ta thấy ngươi cũng ko phải người xấu, (tuy có hơi cục súc - nếu ban đầu đi route trả tiền trị thương) càng ko phải hạng phải lang thang đầu đường xó chợ như bây giờ. Ta đang cần 1 người giúp trông coi hiệu thuốc, và giúp ta những việc vặt trong làm ăn, ngươi biết đấy, chạy đi lấy nguyên liệu ở chỗ này, giao thuốc cho người bệnh ở nơi kia, đại khái thế. Hiện giờ ta chỉ có những việc ấy ngươi có thể giúp. Nếu ngươi ko chê, ta còn 1 căn phòng trống ở tầng trên. Ngươi có thể ở lại đây, sẽ có cơm ăn 3 bữa. Không cần phải trả lời ngay bây giờ, ngươi cứ suy nghĩ cho thấu đáo. Nào, mời!
+Đại Du: Tên tốt tên tốt! Này NVC, ta thấy ngươi cũng ko phải người xấu, (tuy có hơi cục súc - nếu ban đầu đi route trả tiền trị thương) càng ko phải hạng phải lang thang đầu đường xó chợ như bây giờ. Ta đang cần 1 người giúp trông coi hiệu thuốc, và giúp ta những việc vặt trong làm ăn, ngươi biết đấy, chạy đi lấy nguyên liệu ở chỗ này, giao thuốc cho người bệnh ở nơi kia, đại khái thế. Hiện giờ ta chỉ có những việc ấy ngươi có thể giúp. Nếu ngươi ko chê, ta còn 1 căn phòng trống ở tầng trên. Ngươi có thể ở lại đây, sẽ có cơm ăn 3 bữa.
+
+NVC: Thầy không ngại tôi là bại binh nước B sao? Nếu quan quân biết đc, tôi sợ sẽ đem lại rắc rối cho thầy mất.
+
+**Nếu đi route không mất tiền
+
+Đại Du: Ở đây ai mà không biết Đại Du ta. Có ai hỏi, cứ bảo ngươi là họ hàng của ta từ xa tới. Người làng này không tọc mạch, sẽ chẳng ai gặng hỏi đâu. Còn quan quân, bọn chúng muốn trị thương nặng đều phải tìm đến ta, đâu dám gây khó dễ.
+
+**Nếu đi route mất tiền
+
+Đại Du: Ngươi chả bảo ngươi là ngừoi của Điền Đô sao? Vả lại, quan quân ở đây, bọn chúng muốn trị thương nặng đều .....
+
+Đại Du: Không cần phải trả lời ngay bây giờ, ngươi cứ suy nghĩ cho thấu đáo. Nào, mời!
 
 NVC: Mời thầy!!
 
 Cắt cảnh. Chuyển ra bên ngoài nhà Đại Du.
+
+Journal entry:
+
+Hừm, như vậy là ta không còn lo chỗ ăn chỗ ở ở xứ này nữa. Thầy Đại Du có vẻ quá tốt với ta như vậy, cũng có chút nghi ngờ. Nhưng hiện giờ ta có gì để mất đâu. Ta Hãy ở lại đây tạm, trong lúc dò hỏi manh mối của Cương Dụ.
+
+Kết thúc Epilogue. Bây h ng chơi có thể đi lòng vòng trong tất cả các map. Làm randomly generated quest đồ. Khi project đã hoàn thành tới đây, sẽ bắt đầu kickstarter.
