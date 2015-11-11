@@ -399,3 +399,20 @@ NVC: Ta cần mua mang đi. Bạn của ta đang đợi ở nhà.
 Chủ quán: E hè hè Vâng vâng, quý khách hãy sang quầy gọi món. Bọn đầu bếp sẽ làm ngay đây ạ.
 
 Chọn món. Tuỳ món mà đem về Đại Du sẽ có comment khác nhau. Lựa đúng món thì relationship sẽ tăng.
+
+###Cảnh 10: Nhà Đại Du
+NVC: XXXX và rượu về đây!
+**route 1: đúng món
+
+Đại Du: Chà chà, hôm nay lại đc nhắm cả XXXX, quả là sung sướng. Được đấy, chú mình mau ngồi xuống đây!
+( Đại Du rel +5 )
+
+Note: cách xưng hô giữa các nhân vật sẽ thay đổi tuỳ theo relationship point.
+
+**route 2: sai món
+
+Đại Du: Ngươi trở lại vừa đúng lúc rồi đấy. Ta đã hơi cồn cào rồi. Ngươi mau ngồi vào đây ta cùng đánh chén.
+
+2 người ngồi vào phản bày mâm ra.
+
+Đại Du: Thế nào, đã vài hôm không gặp, 
